@@ -4,37 +4,57 @@
 \begin{multicols*}{2}
 
 \paragraph{Turn} is enough time to Move and then
-perform an action. Action could be an attack, a gambit or a spell. 
+perform an Action. Action could be an attack, a gambit or a spell. 
 
+If the action is a melee attack and the target did not attack this turn -- they fight back. Attacks from both attacker and defender are resolved simultaneously. 
+Only those who's turn it is can move without employing \texttt{Move} gambit.
 
-\subsection*{Attacks}
+\subsection*{Melee attacks}
 
-To attack -- take the \texttt{Weapon Dice} noted on your weapon(s), shield, and granted by bonuses and go through the steps below.
+Usually, combatants that are engaged in melee are split into local brawling groups. It is up to the Referee to decide their boundaries. 
+Two sides are treated as if they perform attacks against each other at the same time. Those attacks interact by employing \texttt{Deny} \texttt{Feat} and \texttt{Parry}.
+
+To attack -- take the \texttt{Weapon Dice} noted on your weapon(s), shield, and granted by bonuses and go through the steps below. 
 
 \colbox{
 \begin{enumerate}[nosep, leftmargin=*]
-    \item Declare and spend \texttt{Focus}, if target allocated any \texttt{Focus} for its \emph{Defense} -- they may spent it. Remove matching \texttt{(Dis)Advantages}.
-    \item Those attacking the same target roll at the same time. Don't mix the dice: \texttt{Focus} and \texttt{Stress} apply individually.
+    \item Declare and spend \texttt{Focus}
+    \item Those attacking in the same group roll at the same time. Don't mix the dice: \texttt{Focus} and \texttt{Stress} apply individually.
     \item Remove extra dice added through \texttt{Focus}.
-    \item Declare \texttt{Stress} gain. Target declares their \texttt{Stress} gain. Remove matching \texttt{(Dis)Advantages} and roll added dice.
-    \item Remove extra dice from \texttt{Stress}.
-    \item Now you can mix all dice and declare which one is used as a damage die and which are spent on \texttt{Gambits}.
-    \item If the target or their nearby allies can \texttt{Deny}, they may use it.
-    \item Resolve \texttt{Gambits} that may result in more damage dice(e.g. \texttt{Dismount}).
-    \item If the damage die is discarded -- assign a new one, possibly cancelling a \texttt{Gambit}. Other \texttt{Gambit} allocations can't change. 
-    \item Add any extra \texttt{Damage} from attackers who are \texttt{Bolstering} the Attack.
-    \item Subtract the target’s total \texttt{Armour score}.
-    \item The Attack causes that much \texttt{Damage}.
-    \item Resolve non-damaging \texttt{Gambits}.
+    \item Declare \texttt{Stress} gain. 
+    \item Remove extra dice from \texttt{Stress}.    
 \end{enumerate}
 }
 
+Attackers and defenders both go through these steps and end up with two opposing dice pools.
 
-\paragraph{Defense} is declared at the end of the turn. 
-Allocate any amount of \texttt{Focus}; when you are attacked next turn, you can spend any amount of \texttt{Hope} (p.\pageref*{sec:hopefear}) or allocated \texttt{Focus} to apply \texttt{Disadvantage} to the attack.
-At the end of that turn, mark all that \texttt{Focus} as spent. 
+\paragraph*{Parrying} can be performed by discarding a die that rolled its maximum value from your pool to discard a die from the opposing pool that rolled below its maximum.
 
-\newcolumn 
+Starting with an attacker each side interprets their dice one by one: assign damage or perform a gambit. Each combatant in a group can have no more than one instance of damage to them.
+
+\newcolumn
+
+\colbox{
+\begin{enumerate}[nosep, leftmargin=*]
+    \item Pick a die to interpret: assign damage or perform a gambit
+    \item As a response to die interpretation, the other side can perform a \texttt{Parry} to ward of the danger. 
+    \item As the die is interpreted -- resolve a gambit or assign the damage equal to value rolled
+    \item At any point \texttt{Deny} \texttt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded.
+    \item Discard the interpreted die from the pool.
+    \item Stop when all dice in both pools are interpreted.
+    \item Opposing side repeats these steps if they have dice left, otherwise you repeat these steps.
+\end{enumerate}
+}
+
+After each die is interpreted calculate the damage for each combatant that was assigned any.
+
+\colbox{
+\begin{enumerate}[nosep, leftmargin=*]
+    \item Add \texttt{1} extra \texttt{Damage} for each \texttt{Bolstering} performed by the other side targeting you.
+    \item Subtract the combatant's total \texttt{Armour score}.
+    \item The Attack causes that much \texttt{Damage} to them.
+\end{enumerate}
+}
 
 \subsection*{Damage}
 \label{sec:wounded}
@@ -52,12 +72,6 @@ target’s \texttt{Guard} and their \texttt{Vigor} at the target's discretion; b
 
 \textbf{If} a knight is injured and has no required injury slot left, they are \textbf{Slain}.
 
-\subsection*{Attack properties}
-
-\paragraph{Impaired} attacks roll d4 only and cannot
-gain bonus dice or benefit from Feats.
-
-\paragraph{Blast} attacks target everybody in their area,
-rolling each separately.
+Victims are only \textbf{Slain}, \texttt{Wounded} or \texttt{Injured} if the Virtue was reduced by \texttt{Damage}, never as a result of \emph{Virtue Loss}.
 
 \end{multicols*}
