@@ -69,7 +69,7 @@ After each die is interpreted, calculate damage for each combatant.
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
         \item Increase assigned \texttt{Damage} by \texttt{1} for each \texttt{Bolstering} performed by the other side targeting them.
-        \item Subtract the combatant's total \texttt{Armour score}.
+        \item Subtract their total \texttt{Armour score}.
         \item The Attack causes that much \texttt{Damage} to them.
     \end{enumerate}
 }
@@ -82,7 +82,9 @@ target’s \texttt{Guard} and their \texttt{Vigor} at the target's discretion; b
 
 \textbf{If} their \texttt{Vigor} is unchanged -- they evade the \texttt{Attack}, otherwise -- they are \texttt{Wounded}.
 
-\textbf{If} \texttt{Damage} to \texttt{Vigor} causes an \texttt{Injury}, see p.\pageref*{sec:injuries}, -- fill the \texttt{Injury slot}, record the damage die that dealt it and apply \texttt{Affliction}, also see p.\pageref*{sec:affliction}.
+\textbf{If} they are wounded and \texttt{Guard} did not change -- they receive a \texttt{Scar}, see p. \pageref*{scars}.
+
+\textbf{If} \texttt{Damage} to \texttt{Vigor} causes an \texttt{Injury}, see p. \pageref*{sec:injuries}, -- fill the \texttt{Injury slot}, record the damage die that dealt it and apply \texttt{Affliction}, also see p.\pageref*{sec:affliction}.
 
 \textbf{If} a knight is injured and has no required injury slot left, they are \textbf{Slain}.
 
