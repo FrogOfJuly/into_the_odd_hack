@@ -7,7 +7,7 @@
 \paragraph{Turn} is enough time to Move and then
 perform an Action. Action could be an attack, a spell or standalone gambit without an attack die. 
 
-Characters that are close attack together and those who are on receiving end fight back as a group during the same turn.
+Characters that are close -- attack together. Those who are on receiving end fight back as a group during the same turn.
 Only those who's turn it is can move without employing \texttt{Move} gambit.
 
 \subsection*{Melee attacks}
@@ -18,27 +18,27 @@ Two sides, attackers and defenders, are treated as if they perform attacks again
 To attack -- take the \texttt{Weapon Dice} noted on your weapon(s), shield, and granted by bonuses and go through the steps below. 
 
 \colbox{
-\begin{enumerate}[nosep, leftmargin=*]
-    \item Declare and spend \texttt{Focus}
-    \item Those attacking in the same group roll at the same time. Don't mix the dice: \texttt{Focus} and \texttt{Stress} apply individually.
-    \item Remove extra dice added through \texttt{Focus}.
-    \item Use \texttt{Stress} if any.
-\end{enumerate}
+    \begin{enumerate}[nosep, leftmargin=*]
+        \item Declare and spend \texttt{Focus}
+        \item Those attacking in the same group roll at the same time. Don't mix the dice: \texttt{Focus} and \texttt{Stress} apply individually.
+        \item Remove extra dice added through \texttt{Focus}.
+        \item Use \texttt{Stress} if any.
+    \end{enumerate}
 }
 
 Attackers and defenders both go through these steps and end up with two opposing dice pools.
 
-\paragraph*{Parrying} can be performed by discarding a die that rolled its maximum value from your pool to discard the worst die from the opposing pool.
-The worst die is the die that has the least value rolled among dice that rolled below their maximum values. 
+\paragraph*{Parrying} can be performed by discarding a die that rolled its maximum value from your pool to reroll a die from the opposing pool as long as that die has its value below its maximum.
 
-It is up to the Referee to determine who has an ability to parry.
+It is up to the Referee to determine who has the ability to parry.
 % TODO: steps are different if the parry works this ^ way
 % [x] TODO: unclear that one by one means interleaving with the defender
-\paragraph*{Interpretation of the attack dice} starts with a dice from attacker's pool and goes through both of them by alternation: each die is used to assign damage, perform a gambit or do nothing. 
-
-You can assign damage dice to combatants as long as each of them has no more than one. See steps below for details.
 
 \newcolumn
+
+\paragraph*{Interpretation of the attack dice} starts with parries, after that each die is used to assign damage, perform a gambit or do nothing. 
+
+You can assign damage dice to combatants as long as each of them has no more than one. See steps below for details.
 
 % [x] TODO: unclear what to do with low dice(below 4)
 % [x] TODO: unclear that you can assign each unit in a group a damage die.
@@ -52,28 +52,26 @@ You can assign damage dice to combatants as long as each of them has no more tha
 % TODO: make parry discard the die with least value instead of making it a choice. 
 %       Then only Deny will be order dependent, but it also can be shifted to before interpretation 
 %       if the order ought to be entirely removed.
-
 \colbox{
-\begin{enumerate}[nosep, leftmargin=*]
-    \item Pick a die to interpret: assign damage, perform a gambit or do nothing with it
-    \item As a response to die interpretation, the other side can perform a \texttt{Parry} to ward of the danger
-    \item As the die is interpreted -- resolve a gambit or assign the damage equal to value rolled
-    \item Discard the interpreted die from the pool
-    \item At any point \texttt{Deny} \texttt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded.
-    \item At any point \texttt{Focus} \texttt{Feat} can be used instead of interpreting a die, it can't be \texttt{parried} or \texttt{Denied}
-    \item Opposing side repeats these steps if their pool is not empty, otherwise you go again.
-    \item Stop when there no dice left in both pools.
-\end{enumerate}
+    \begin{enumerate}[nosep, leftmargin=*]
+        \item Each side choses which dice too parry, after that no more parrying is allowed
+        \item Each side interprets their dice: damage, gambit or nothing 
+        \item Each side resolves Gambits and assigns damage one by one in any order
+        \item At any point \texttt{Deny} \texttt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded. \texttt{Deny} can't be denied
+        \item At any point \texttt{Focus} \texttt{Feat} can be used instead of interpreting a die, it can't be \texttt{parried} or \texttt{Denied}
+    \end{enumerate}
 }
+
+% TODO: maybe bolstering should increase assigned damage by 1 for each combatant who already takes damage
 
 After each die is interpreted, calculate damage for each combatant.
 
 \colbox{
-\begin{enumerate}[nosep, leftmargin=*]
-    \item Increase assigned \texttt{Damage} by \texttt{1} for each \texttt{Bolstering} performed by the other side targeting them.
-    \item Subtract the combatant's total \texttt{Armour score}.
-    \item The Attack causes that much \texttt{Damage} to them.
-\end{enumerate}
+    \begin{enumerate}[nosep, leftmargin=*]
+        \item Increase assigned \texttt{Damage} by \texttt{1} for each \texttt{Bolstering} performed by the other side targeting them.
+        \item Subtract the combatant's total \texttt{Armour score}.
+        \item The Attack causes that much \texttt{Damage} to them.
+    \end{enumerate}
 }
 
 \subsection*{Damage}
