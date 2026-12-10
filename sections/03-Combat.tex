@@ -1,32 +1,50 @@
-\pagetopsection{ \fontsize{35}{45}\selectfont Combat}
+\pagetopsection{Combat}
 
 
 \begin{multicols*}{2}
 
 % TODO: unclear that action and gambit are not mutually exclusive, but spell is
 \paragraph{Turn} is enough time to Move and then
-perform an Action. Action could be an attack, a spell or standalone gambit without an attack die. 
+perform an Action. Action could be an attack, a spell or a standalone gambit without an attack die. 
 
 Characters that are close -- attack together. Those who are on receiving end fight back as a group during the same turn.
-Only those who's turn it is can move without employing \texttt{Move} gambit.
+% Only those who's turn it is can move without employing \texttt{Move} gambit.
+
+They are split into local brawling groups. It is up to the Referee to decide their boundaries. 
+Two sides, attackers and defenders, are treated as if they perform attacks against each other at the same time. They interact with \tt{Deny} \tt{Feat} and \tt{Parry}.
+
+\subsection*{Breaking from melee}
+
+You can break from melee by using your movement. 
+Everyone who retreats while leaving allies behind does not suffer consequences, but adds a \tt{d8} to the next attack against them.
+
+When last combatant retreats -- they suffer an opportunity attack that consists of all those \tt{d8}s plus an additional one.
+
+% If you leave your allies in a fight you don't suffer any consequences, but those who are left do. Add a \tt{d8} to next attack against them.
+
+% If you are breaking from melee alone -- you suffer an opportunity attack that consists from all \tt{d8}s that are produced be those retreating including you. 
+% E.g. if you are the third and the last person who leaves melee combat -- you suffer opportunity attack consisting of \tt{3d8}. 
+
+You can coordinate the retreat, then you suffer the same opportunity attack, but as a group. The number of those \tt{d8}s can't exceed the number of enemies you flee from.
+
+% If you break from melee with a \texttt{Move} gambit -- there are no penalties.
+
+% TODO: it is probably more consistent when combatants on the other side contribute their weapon dice 
 
 \subsection*{Melee attacks}
-
-The combatants that are engaged in melee are split into local brawling groups. It is up to the Referee to decide their boundaries. 
-Two sides, attackers and defenders, are treated as if they perform attacks against each other at the same time. Those attacks interact by employing \texttt{Deny} \texttt{Feat} and \texttt{Parry}.
 
 To attack -- take the \texttt{Weapon Dice} noted on your weapon(s), shield, and granted by bonuses and go through the steps below. 
 
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
         \item Declare and spend \texttt{Focus}
-        \item Those attacking in the same group roll at the same time. Don't mix the dice: \texttt{Focus} and \texttt{Stress} apply individually.
+        \item Those attacking in the same group roll at the same time. Don't mix the dice: \tt{Focus} and \tt{Stress} apply individually.
         \item Remove extra dice added through \texttt{Focus}.
         \item Use \texttt{Stress} if any.
     \end{enumerate}
 }
 
-Attackers and defenders both go through these steps and end up with two opposing dice pools.
+Attackers and defenders both go through these steps gathering opposing dice pools.
 
 \paragraph*{Parrying} can be performed by discarding a die that rolled its maximum value from your pool to reroll a die from the opposing pool as long as that die has its value below its maximum.
 
@@ -80,11 +98,11 @@ After each die is interpreted, calculate damage for each combatant.
 The attack’s \texttt{Damage} is split between the
 target’s \texttt{Guard} and their \texttt{Vigor} at the target's discretion; both are reduced by the respective amount.
 
-\textbf{If} their \texttt{Vigor} is unchanged -- they evade the \texttt{Attack}, otherwise -- they are \texttt{Wounded}.
+\textbf{If} their \texttt{Vigor} is unchanged -- they evade the \texttt{Attack}, otherwise -- they are wounded.
 
 \textbf{If} they are wounded and \texttt{Guard} did not change -- they receive a \texttt{Scar}, see p. \pageref*{scars}.
 
-\textbf{If} \texttt{Damage} to \texttt{Vigor} causes an \texttt{Injury}, see p. \pageref*{sec:injuries}, -- fill the \texttt{Injury slot}, record the damage die that dealt it and apply \texttt{Affliction}, also see p.\pageref*{sec:affliction}.
+\textbf{If} \texttt{Damage} to \texttt{Might} causes an \texttt{Injury}, -- fill the \texttt{Injury slot}, record the damage die, roll a \tt{Scar} and apply \texttt{Affliction}, see p. \pageref*{sec:injuries} and \pageref*{sec:affliction}.
 
 \textbf{If} a knight is injured and has no required injury slot left, they are \textbf{Slain}.
 

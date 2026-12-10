@@ -11,6 +11,8 @@
 \usepackage{pdfpages}
 \usepackage{tikz}
 
+\usepackage{array}
+
 \makeatletter
 \def\parsecomma#1,#2\endparsecomma{\def\page@x{#1}\def\page@y{#2}}
 \tikzdeclarecoordinatesystem{page}{
@@ -33,7 +35,7 @@
 
 \hypersetup{
     colorlinks,
-    linkcolor={red!50!black},
+    linkcolor={black!80!black},
     citecolor={blue!50!black},
     urlcolor={black!80!black}
 }
@@ -49,16 +51,30 @@ contents={%
     \ifnum\value{page}=2 {\includegraphics[width=\paperwidth,height=\paperheight]{media/background/Realm_cleared-0-border.jpg}} \fi
     \ifnum\value{page}=3 {\includegraphics[width=\paperwidth,height=\paperheight]{media/background/Realm_cleared-1-border.jpg}} \fi
  } \else {
-  \ifnum\value{page}=12 {\includegraphics[width=\paperwidth,height=\paperheight]{media/background/background_handmade_white_both_corners.png}} \else {
-  \ifnum\value{page}=13 {\includegraphics[width=\paperwidth,height=\paperheight]{media/background/background_handmade_white_both_corners.png}} \else {
+  \ifnum\value{page}=16 {} \else {
+  \ifnum\value{page}=17 {} \else {
+%   \ifnum\value{page}=32 {} \else {
+%   \ifnum\value{page}=33 {} \else {
+%   \ifnum\value{page}=34 {} \else {
+%   \ifnum\value{page}=35 {} \else {
     \ifodd\value{page} \includegraphics[width=\paperwidth,height=\paperheight]{media/background/background_handmade_white_flipped.png} \else \includegraphics[width=\paperwidth,height=\paperheight]{media/background/background_handmade_white.png} \fi
   }\fi
+%   }\fi
+%   }\fi
+%   }\fi
+%   }\fi
   }\fi
 }\fi}}
 
-
 \author{\textit{Written by FrogOfJuly \& Zentas}}
 \renewcommand\zinetitle{The Odd}
+
+\newcommand{\Mi}{\texttt{Might}}
+\newcommand{\Fi}{\texttt{Finesse}}
+\newcommand{\Cl}{\texttt{Clarity}}
+\newcommand{\Wi}{\texttt{Will}}
+
+\renewcommand{\tt}[1]{\texttt{#1}} 
 
 \begin{document}
 
@@ -66,17 +82,33 @@ contents={%
 \input{sections/00-Abstract.tex}
 \input{sections/00-Getting-started.tex}
 
-\newpage \ % The empty page
-\newpage \ % The empty page
-\newpage \input{sections/01-Creating-a-knight.tex} 
+\newpage \thispagestyle{empty} \ % The empty page
+\newpage \thispagestyle{empty} \ % The empty page
+\newpage 
+  \section*{\centering \fontsize{35}{45}\selectfont Table of contents} 
+  { \def\selectfont{} 
+      \renewcommand{\contentsname}{}
+      \tableofcontents
+  }
+\newpage \thispagestyle{plain} \ % The empty page
 \newpage \input{sections/02-Basic-rules.tex}
+\newpage \input{sections/02a-Basic-rules.tex}
+\newpage \input{sections/01-Creating-a-char.tex} 
+\newpage \label{sec:ch_sheet} \includepdf[pages={1}]{media/character-sheet.pdf}
+
 \newpage \input{sections/03-Combat.tex}
 \newpage \input{sections/04-Combat.tex}
 \newpage \input{sections/05-Lasting-damage-n-healing.tex}
 \newpage \input{sections/05a-Lasting-damage-n-healing.tex}
 \newpage \input{sections/06-Recovery.tex}
-\newpage \input{sections/07-Equipment.tex}
-% \newpage \input{sections/08-People-of-the-Realm.tex}
+
+\newpage \input{sections/07-Revelations.tex}
+\newpage \input{sections/07a-Revelations.tex}
+\newpage \input{sections/07b-Revelations.tex}
+
+\newpage \input{sections/08-Equipment.tex}
+\newpage \input{sections/08a-Equipment.tex}
+
 \newpage \input{sections/09-Spellweaving.tex}
 \newpage \input{sections/10-Creating-a-Spellweaver.tex}
 \newpage \input{sections/11-Familiar-arcana.tex}
@@ -87,12 +119,46 @@ contents={%
 \newpage \input{sections/16-Vesna.tex}
 \newpage \input{sections/17-Aestur.tex}
 \newpage \input{sections/18-Corrust.tex}
-\newpage \input{sections/19-Quirks.tex}
-
-\newpage \label{sec:ch_sheet} \includepdf[pages={1}]{media/character-sheet.pdf}
+% \newpage \input{sections/19-Quirks.tex}
 
 \newpage \input{sections/20-Traits.tex}
 \newpage \input{sections/20a-Traits.tex}
+\newpage \input{sections/20b-Traits.tex}
+\newpage \input{sections/20c-Traits.tex}
+
+% \newgeometry{
+%     bindingoffset=0cm,
+%     inner=0cm, % Inner margin
+%     outer=-0.71cm, % Outer margin
+%     top=0cm, % Top margin
+%     bottom=0.0cm, % Bottom margin
+%     footskip=0cm, % Space for the page number
+%     headheight=12pt
+% }
+
+% \savegeometry{odd_revelation}
+% \restoregeometry
+
+% \newgeometry{
+%     bindingoffset=0cm,
+%     inner=-0.7cm, % Inner margin
+%     outer=0cm, % Outer margin
+%     top=0cm, % Top margin
+%     bottom=0cm, % Bottom margin
+%     footskip=0cm, % Space for the page number
+%     headheight=12pt
+% }
+
+% \savegeometry{even_revelation}
+% \restoregeometry
+
+% \newpage \input{sections/20f-Revelations.tex}
+% \newpage \input{sections/20g-Revelations.tex}
+% \newpage \input{sections/20h-Revelations.tex}
+% \newpage \input{sections/20i-Revelations.tex}
+
+\loadgeometry{default}
+
 \newpage \input{sections/21-Sickness-n-Malady.tex}
 \newpage \input{sections/22-Sickness-n-Malady.tex}
 \newpage \input{sections/23-Forgotten-arcana.tex}

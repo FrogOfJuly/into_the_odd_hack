@@ -1,14 +1,14 @@
 \pagetopsection{Lasting damage \& Healing}
 
-\tikz[remember picture,overlay] \node[opacity=1,inner sep=0pt] at (page cs:0.5,-0.35){\includegraphics[width=0.5\paperwidth]{media/healing-cropped-0.png}};
+\tikz[remember picture,overlay] \node[opacity=1,inner sep=0pt] at (page cs:0.5,-0.5){\includegraphics[width=0.5\paperwidth]{media/healing-cropped-0.png}};
 
 \begin{multicols*}{2}
 
 \subsection*{Scars} 
 
 
-Once a knight sustains \texttt{Damage} to \texttt{Vigor} that does not reduce their \texttt{GD}, they gain a \texttt{Scar}.
-Roll the damage die again, add the number of your occupied \texttt{injury slots}, and see the table below. 
+Once a character sustains an \tt{Injury} -- they gain a \texttt{Scar}.
+Roll the recorded damage die again, add the number of other \tt{Injuries} the character has, and consult the table below. 
 
 \begin{center}
   \rowcolors{2}{gray!25}{white}
@@ -17,43 +17,62 @@ Roll the damage die again, add the number of your occupied \texttt{injury slots}
         \hline
         \textbf{Roll} & \textbf{Scar} \\
         \hline
-        \texttt{1} & A lucky escape, Lose \texttt{d6} \texttt{Spirit}.\\
-        \texttt{2} & An old wound opens. One \texttt{injury} becomes untreated again. If your max \texttt{GD} is \texttt{2} or less, increase it by \texttt{d6}. \\
-        \texttt{3} & A sudden pain demands attention, Lose \texttt{1} \texttt{Focus}.\\
-        \texttt{4} & Pain drowns the senses, Lose \texttt{d6} \texttt{Clarity}. If your max \texttt{GD} is \texttt{4} or less, increase it by \texttt{d6}.\\
-        \texttt{5} & Something wrong on the inside. Gain \texttt{1} \texttt{Stress}.\\
-        \texttt{6} & Gruesome vision of torn flesh, Lose \texttt{2} \texttt{Focus}. If your max \texttt{GD} is \texttt{6} or less, increase it by \texttt{d6}.\\
-        \texttt{7} & A heavy blow numbs the mind, Lose \texttt{2d6} \texttt{Clarity}.\\
-        \texttt{8} & Something taken in violent struggle, Gain \texttt{2} \texttt{Stress}. When you get patched up, if your max \texttt{GD} is \texttt{8} or less, increase it by \texttt{d6}.\\
-        \texttt{9} & With a crack, a torturous break, Lose \texttt{2d6} \texttt{Spirit}.\\
-        \texttt{10} & A limb rendered useless for combat. If your max \texttt{GD} is \texttt{10} or less, increase it by \texttt{d6}. \\
-        \texttt{11} & Death hunts you. Gain \texttt{4} \texttt{Stress}. \\
-        \texttt{12} & A most dolorous stroke. When you achieve revenge, if your max \texttt{GD} is 12 or less, increase it by d6.\\
-        \texttt{13+} & A spiral of death makes another turn. Gain one \texttt{Severe Injury}.\\
+        \texttt{1} & A lucky escape. \\
+        \texttt{2} & Scarlet flare blossoms. Lose \texttt{d6} \texttt{Spirit}. Your are \tt{Bleeding}. \\
+        \texttt{3} & Sudden pain and then nothing, Lose \texttt{1} \texttt{Focus}. You feel \tt{Numbness} creeping in. \\
+        \texttt{4} & Pain drowns the senses, Lose \texttt{d6} \texttt{Clarity}. You are in \tt{Agony}.\\
+        \texttt{5} & Something wrong on the inside. Gain \texttt{1} \texttt{Stress}. You are in \tt{Distress}. \\
+        \texttt{6} & Gruesome vision of torn flesh, Lose \texttt{2} \texttt{Focus}. Your are \tt{Bleeding}. \\
+        \texttt{7} & A daze of a heavy blow, Lose \texttt{2d6} \texttt{Clarity}. You feel \tt{Numbness} creeping in. \\
+        \texttt{8} & Something taken in violent struggle, Gain \texttt{2} \texttt{Stress}. You are in \tt{Agony}. \\
+        \texttt{9} & With a crack, a torturous break, Lose \texttt{2d6} \texttt{Spirit}. You are in \tt{Distress}. \\
+        \texttt{10} & A limb rendered useless for combat. You feel \tt{Numbness} creeping in.\\
+        \texttt{11} & Death hunts you. Suffer \texttt{Trauma}. You are in \tt{Distress}\\
+        \texttt{12} & A most dolorous stroke. \\
+        \texttt{13+} & A spiral of violence makes another turn. Gain one \texttt{Severe Injury}. Your are \tt{Bleeding}. \\
         \hline
     \end{tabular}
 \end{center}
 
-\newcolumn{}
-
 \subsection*{Injuries}
 \label{sec:injuries}
 
-A knight's body is tough and trained since childhood, but it can endure only so much.
-Dice that determine a knight's \texttt{Vigor} also control the amount of \texttt{Severe and Lethal Injuries} they can sustain.
-To track those injuries, use \texttt{Injury Slots} that record the nature of the \texttt{Injury}, the damage die that caused it, and its \texttt{Affliction}.
-Injury persists until healed(p.\pageref*{sec:healing})
+The amount of \tt{Vital} and \tt{Periphery} inventory slots determine amount of \tt{Injuries} any character can can sustain.
+
+\newcolumn{}
+
+To track those injuries, use \texttt{Inventory Slots}: they record the damage die and an \texttt{Affliction}.
+Injury persists until healed(p.\pageref*{sec:healing}).
 
 Damage from the \texttt{Attack} causes at most one \texttt{Injury}; see below, and one more can come from gaining a \texttt{Scar}. 
 
 \colbox{
 \begin{itemize}[nosep, leftmargin=*]
-    \item[\ding{170}] If a knight lost from \texttt{4} to half of their remaining \texttt{Vigor} through \texttt{Damage} -- take a \texttt{Severe Injury}.
-    \item[\textbf{\textdagger}] If a knight lost half or more of their remaining \texttt{Vigor} -- take a \texttt{Lethal Injury}.
+    \item[\ding{170}] If a character lost from \texttt{4} to half of their remaining \texttt{Vigor} through \texttt{Damage} -- take a \texttt{Severe Injury}.
+    \item[\textbf{\textdagger}] If a character lost half or more of their remaining \texttt{Vigor} -- take a \texttt{Lethal Injury}.
 \end{itemize}
-If injury is \textbf{Lethal} -- knight falls unconsciousness until treated.
+
 }
 
-Each \textbf{untreated} \texttt{Injury} comes with \texttt{Affliction}, see p.\pageref*{sec:affliction}.
+\tt{Severe} Injury fills any slot, while \tt{Lethal} can occupy only \tt{Vital} slot. 
+
+Until affliction is treated, character loses \tt{1} of the corresponding(see Afflictions below) \tt{Virtue} if the injury occupies \tt{Peripheral Slot} and \tt{d4} if it is a \tt{Vital Slot}.
+
+Additionally, if injury is \textbf{Lethal} -- character falls unconsciousness until treated.
+
+\begin{center}
+  \rowcolors{2}{gray!25}{white}
+    \label{sec:affliction}
+    \begin{tabular}{|m{1.7cm}|m{6cm}|}
+        \hline
+        \multicolumn{2}{|c|}{\textbf{Afflictions}} \\
+        \hline
+        \texttt{Bleeding} & The cut is deep: lose \texttt{Might} when your turn starts\\
+        \texttt{Numbness} & Muscles refuse to comply: lose \texttt{Finesse} when your turn starts\\
+        \texttt{Agony} & Pain is unbearable: lose \texttt{Clarity} when your turn starts\\
+        \texttt{Distress} & Grievous wound:  lose \texttt{Will} when your turn starts\\
+        \hline
+    \end{tabular}
+\end{center}
 
 \end{multicols*}
