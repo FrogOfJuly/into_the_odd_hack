@@ -11,11 +11,9 @@ When a character suffers \tt{Damage} in combat that reduces \Mi{} they might sus
 
 \colbox{
 \begin{itemize}[nosep, leftmargin=*]
-    \item[\ding{170}] If a character lost from \texttt{4} to half of their remaining \Mi{} through \texttt{Damage} -- take a \texttt{Severe Injury}. Gain a \tt{Scar}.
+    \item[\ding{170}] If a character lost from \texttt{4} to half of their remaining \Mi{} through \texttt{Damage} -- take a \texttt{Severe Injury}. Record damage die and gain a \tt{Scar}.
     \item[\textbf{\textdagger}] If a character lost half or more of their remaining \Mi{} -- take a \texttt{Lethal Injury}. Gain a \tt{Scar} and blackout.
 \end{itemize}
-
-Record the damage die that dealt damaged that caused an \tt{Injury}. 
 
 }
 
@@ -24,7 +22,7 @@ they record the damage die and an \texttt{Affliction} you gain after rolling a \
 
 \tt{Lethal Injury} can occupy only \tt{Vital} slot, while \tt{Severe} can occupy any slot, but it is treated as \tt{Lethal} if you fill a \tt{Vital} slot with it.
 
-Injury persists until healed(p.\pageref*{sec:healing}) and \textbf{disables} \tt{Inventory Slot} it occupies.
+Injury persists until healed(p.\pageref*{sec:healing}) and \textbf{disables} \tt{Inventory Slot} it occupies \textbf{once the combat the character got it in is over}. Adrenaline is a hell of a drug.
 
 \paragraph*{Scar} is gained by rolling the recorded damage die, adding the number of other \tt{Injuries} the character has, and consulting the Scar table below. That also determines affliction.
 
@@ -57,9 +55,9 @@ Until affliction is treated, character loses \tt{1} of the corresponding(see Aff
         \hline
         \texttt{1} & A lucky escape, but you are in \tt{Distress}. \\
         \texttt{2} & Scarlet flare blossoms. Lose \texttt{d6} \Wi{}. Your are \tt{Bleeding}. \\
-        \texttt{3} & Sudden pain and then nothing, Lose \texttt{1} \texttt{Focus}. You feel \tt{Numbness} creeping in. \\
+        \texttt{3} & Sudden pain and then nothing, Lose \texttt{d6} \Fi{}. You feel \tt{Numbness} creeping in. \\
         \texttt{4} & Pain drowns the senses, Lose \texttt{d6} \Cl{}. You are in \tt{Agony}.\\
-        \texttt{5} & Something wrong on the inside. Gain \texttt{1} \texttt{Stress}. You are in \tt{Distress}. \\
+        \texttt{5} & Something wrong on the inside. Gain Lose \texttt{2d6} \Fi{}. You are in \tt{Distress}. \\
         \texttt{6} & Gruesome vision of torn flesh, Lose \texttt{2} \texttt{Focus}. Your are \tt{Bleeding}. \\
         \texttt{7} & A daze of a heavy blow, Lose \texttt{2d6} \Cl{}. You feel \tt{Numbness} creeping in. \\
         \texttt{8} & Something taken in violent struggle, Gain \texttt{2} \texttt{Stress}. You are in \tt{Agony}. \\
@@ -71,5 +69,7 @@ Until affliction is treated, character loses \tt{1} of the corresponding(see Aff
         \hline
     \end{tabular}
 \end{center}
+
+\paragraph{TODO:} shift scars downwards, fill low values with beneficial effects. Get rid of 13+ result.
 
 \end{multicols*}

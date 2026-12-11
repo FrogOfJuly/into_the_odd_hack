@@ -14,28 +14,39 @@ Weapons have properties to reflect their behavior.
     \item \textbf{Heavy} weapons require both hands
     \item \textbf{Long} weapons are \textbf{Heavy} and are \texttt{Impaired} in confined environments.
     \item \textbf{Slow} weapons cannot be used if the attacker has moved this turn.
+    \item \textbf{Nimble} weapons allow \tt{Move} and \tt{Step back} gambit to discard any die, instead of \tt{4+}.
 \end{itemize}
 Melee hefty weapons can be two-handed: add its lowest weapon die to the attack and \texttt{Downface} it.
 
 \paragraph{Common Weapons.}
 \begin{itemize}[nosep, leftmargin=*]
-    \item [$\bullet$] Simple tools: \texttt{d6 hefty}. (pitchfork, hatchet)
-    \item [$\bullet$] Long, Slow Tools: \texttt{d8 long, slow}. (staff, logging axe, pick)
-    \item [$\bullet$] Hand Weapons: \texttt{d6}. (dagger, club, handaxe)
-    \item [$\bullet$] Hefty Weapons: \texttt{d8 hefty}. (spear, mace, axe)
-    \item [$\bullet$] Long Weapons: \texttt{d10 long}. (poleaxe, billhook)
-    \item [$\bullet$] Sling: \texttt{d4 hefty}
+    \item [$\bullet$] Pitchfork, hatchet, simple tools: \texttt{d6 hefty}
+    \item [$\bullet$] Staff, logging axe, pick: \texttt{d8 long, slow}
+    \item [$\bullet$] Club, handaxe, hand weapons: \texttt{d6}
+    \item [$\bullet$] Dagger, sickle, nimble weapons: \texttt{d6 nimble}
+    \item [$\bullet$] Spear, mace, axe, hefty weapons: \texttt{d8 hefty}
+    \item [$\bullet$] Billhook, long weapons: \texttt{d10 long}
+    \item [$\bullet$] Sling: \texttt{d4 hefty, nimble}
     \item [$\bullet$] Javelin: \texttt{d6 hefty}
 \end{itemize}
 \paragraph{Uncommon Weapons.}
 \begin{itemize}[nosep, leftmargin=*]
-    \item [$\bullet$] Shortbow: \texttt{d6 long, slow}
-    \item [$\bullet$] Shortsword: \texttt{2d6}
-    \item [$\bullet$] Longbow: \texttt{d8 slow}
+    \item [$\bullet$] Shortbow: \texttt{d6 hefty}
+    \item [$\bullet$] Shortsword: \texttt{2d6 nimble}
+    \item [$\bullet$] Longbow: \texttt{d8 heavy, slow}
+\end{itemize}
+\paragraph{Specialist Weapons.}
+\begin{itemize}[nosep, leftmargin=*]
+    \item [$\bullet$] Mace: \tt{d8 hefty}, \tt{+2d6} vs armour
+    \item [$\bullet$] Warhammer: \texttt{d8 hefty}, \tt{+d10} vs armour
+    \item [$\bullet$] Maul: \tt{d10 + 2d4 long}, \tt{+d6} vs armour
+    \item [$\bullet$] Scimitar: \texttt{2d6}, \tt{+d6} vs unarmoured
+    \item [$\bullet$] Pilum: \tt{d6 hefty}, \tt{+2d4} vs shields 
 \end{itemize}
 \paragraph{Rare Weapons.}
 \begin{itemize}[nosep, leftmargin=*]
-    \item [$\bullet$] Longsword: \texttt{2d8 hefty}
+    \item [$\bullet$] Longsword: \texttt{2d8 hefty, nimble}
+    \item [$\bullet$] Bastardsword: \tt{2d8 hefty}, \tt{+d8} two-handed
     \item [$\bullet$] Greatsword: \texttt{2d10 long, slow}
     \item [$\bullet$] Curvebow: \texttt{2d6 long, slow}
     \item [$\bullet$] Crossbow: \texttt{2d8 heavy, slow}
