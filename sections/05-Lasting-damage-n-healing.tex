@@ -4,61 +4,31 @@
 
 \begin{multicols*}{2}
 
-\subsection*{Scars} 
-
-
-Once a character sustains an \tt{Injury} -- they gain a \texttt{Scar}.
-Roll the recorded damage die again, add the number of other \tt{Injuries} the character has, and consult the table below. 
-
-\begin{center}
-  \rowcolors{2}{gray!25}{white}
-  \label{scars}
-    \begin{tabular}{|c|p{6.4cm}|}
-        \hline
-        \textbf{Roll} & \textbf{Scar} \\
-        \hline
-        \texttt{1} & A lucky escape. \\
-        \texttt{2} & Scarlet flare blossoms. Lose \texttt{d6} \texttt{Spirit}. Your are \tt{Bleeding}. \\
-        \texttt{3} & Sudden pain and then nothing, Lose \texttt{1} \texttt{Focus}. You feel \tt{Numbness} creeping in. \\
-        \texttt{4} & Pain drowns the senses, Lose \texttt{d6} \texttt{Clarity}. You are in \tt{Agony}.\\
-        \texttt{5} & Something wrong on the inside. Gain \texttt{1} \texttt{Stress}. You are in \tt{Distress}. \\
-        \texttt{6} & Gruesome vision of torn flesh, Lose \texttt{2} \texttt{Focus}. Your are \tt{Bleeding}. \\
-        \texttt{7} & A daze of a heavy blow, Lose \texttt{2d6} \texttt{Clarity}. You feel \tt{Numbness} creeping in. \\
-        \texttt{8} & Something taken in violent struggle, Gain \texttt{2} \texttt{Stress}. You are in \tt{Agony}. \\
-        \texttt{9} & With a crack, a torturous break, Lose \texttt{2d6} \texttt{Spirit}. You are in \tt{Distress}. \\
-        \texttt{10} & A limb rendered useless for combat. You feel \tt{Numbness} creeping in.\\
-        \texttt{11} & Death hunts you. Suffer \texttt{Trauma}. You are in \tt{Distress}\\
-        \texttt{12} & A most dolorous stroke. \\
-        \texttt{13+} & A spiral of violence makes another turn. Gain one \texttt{Severe Injury}. Your are \tt{Bleeding}. \\
-        \hline
-    \end{tabular}
-\end{center}
-
-\subsection*{Injuries}
+\subsection*{Sustaining an Injury} 
 \label{sec:injuries}
 
-The amount of \tt{Vital} and \tt{Periphery} inventory slots determine amount of \tt{Injuries} any character can can sustain.
-
-\newcolumn{}
-
-To track those injuries, use \texttt{Inventory Slots}: they record the damage die and an \texttt{Affliction}.
-Injury persists until healed(p.\pageref*{sec:healing}).
-
-Damage from the \texttt{Attack} causes at most one \texttt{Injury}; see below, and one more can come from gaining a \texttt{Scar}. 
+When a character suffers \tt{Damage} in combat that reduces \Mi{} they might sustain an \tt{Injury}.
 
 \colbox{
 \begin{itemize}[nosep, leftmargin=*]
-    \item[\ding{170}] If a character lost from \texttt{4} to half of their remaining \texttt{Vigor} through \texttt{Damage} -- take a \texttt{Severe Injury}.
-    \item[\textbf{\textdagger}] If a character lost half or more of their remaining \texttt{Vigor} -- take a \texttt{Lethal Injury}.
+    \item[\ding{170}] If a character lost from \texttt{4} to half of their remaining \Mi{} through \texttt{Damage} -- take a \texttt{Severe Injury}. Gain a \tt{Scar}.
+    \item[\textbf{\textdagger}] If a character lost half or more of their remaining \Mi{} -- take a \texttt{Lethal Injury}. Gain a \tt{Scar} and blackout.
 \end{itemize}
+
+Record the damage die that dealt damaged that caused an \tt{Injury}. 
 
 }
 
-\tt{Severe} Injury fills any slot, while \tt{Lethal} can occupy only \tt{Vital} slot. 
+The amount of \tt{Vital} and \tt{Periphery} inventory slots determines number of \tt{Injuries} any character can can sustain: 
+they record the damage die and an \texttt{Affliction} you gain after rolling a \tt{Scar}.
+
+\tt{Lethal Injury} can occupy only \tt{Vital} slot, while \tt{Severe} can occupy any slot, but it is treated as \tt{Lethal} if you fill a \tt{Vital} slot with it.
+
+Injury persists until healed(p.\pageref*{sec:healing}) and \textbf{disables} \tt{Inventory Slot} it occupies.
+
+\paragraph*{Scar} is gained by rolling the recorded damage die, adding the number of other \tt{Injuries} the character has, and consulting the Scar table below. That also determines affliction.
 
 Until affliction is treated, character loses \tt{1} of the corresponding(see Afflictions below) \tt{Virtue} if the injury occupies \tt{Peripheral Slot} and \tt{d4} if it is a \tt{Vital Slot}.
-
-Additionally, if injury is \textbf{Lethal} -- character falls unconsciousness until treated.
 
 \begin{center}
   \rowcolors{2}{gray!25}{white}
@@ -67,10 +37,37 @@ Additionally, if injury is \textbf{Lethal} -- character falls unconsciousness un
         \hline
         \multicolumn{2}{|c|}{\textbf{Afflictions}} \\
         \hline
-        \texttt{Bleeding} & The cut is deep: lose \texttt{Might} when your turn starts\\
-        \texttt{Numbness} & Muscles refuse to comply: lose \texttt{Finesse} when your turn starts\\
-        \texttt{Agony} & Pain is unbearable: lose \texttt{Clarity} when your turn starts\\
-        \texttt{Distress} & Grievous wound:  lose \texttt{Will} when your turn starts\\
+        \texttt{Bleeding} & The cut is deep: lose \texttt{Might} when your turn starts.\\
+        \texttt{Numbness} & Muscles refuse to comply: lose \Fi{} when your turn starts.\\
+        \texttt{Agony} & Pain is unbearable: lose \Cl{} when your turn starts.\\
+        \texttt{Distress} & Grievous wound:  lose \texttt{Will} when your turn starts.\\
+        \hline
+    \end{tabular}
+\end{center}
+
+
+\newcolumn
+
+\begin{center}
+  \rowcolors{2}{gray!25}{white}
+  \label{scars}
+    \begin{tabular}{|c|p{6.4cm}|}
+        \hline
+        \textbf{Roll} & \textbf{Scar} \\
+        \hline
+        \texttt{1} & A lucky escape, but you are in \tt{Distress}. \\
+        \texttt{2} & Scarlet flare blossoms. Lose \texttt{d6} \Wi{}. Your are \tt{Bleeding}. \\
+        \texttt{3} & Sudden pain and then nothing, Lose \texttt{1} \texttt{Focus}. You feel \tt{Numbness} creeping in. \\
+        \texttt{4} & Pain drowns the senses, Lose \texttt{d6} \Cl{}. You are in \tt{Agony}.\\
+        \texttt{5} & Something wrong on the inside. Gain \texttt{1} \texttt{Stress}. You are in \tt{Distress}. \\
+        \texttt{6} & Gruesome vision of torn flesh, Lose \texttt{2} \texttt{Focus}. Your are \tt{Bleeding}. \\
+        \texttt{7} & A daze of a heavy blow, Lose \texttt{2d6} \Cl{}. You feel \tt{Numbness} creeping in. \\
+        \texttt{8} & Something taken in violent struggle, Gain \texttt{2} \texttt{Stress}. You are in \tt{Agony}. \\
+        \texttt{9} & With a crack, a torturous break, Lose \texttt{2d6} \Wi{}. You are in \tt{Distress}. \\
+        \texttt{10} & TODO: ?? You feel \tt{Numbness} creeping in.\\
+        \texttt{11} & Death hunts you. Suffer \texttt{Trauma}. You are in \tt{Distress}.\\
+        \texttt{12} & A most dolorous stroke. TODO: ??\\
+        \texttt{13+} & A spiral of violence makes another turn. Gain one \texttt{Severe Injury}. Your are \tt{Bleeding}. \\
         \hline
     \end{tabular}
 \end{center}

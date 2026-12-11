@@ -37,7 +37,7 @@ To attack -- take the \texttt{Weapon Dice} noted on your weapon(s), shield, and 
 
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
-        \item Declare and spend \texttt{Focus}
+        \item Declare and spend \texttt{Focus}.
         \item Those attacking in the same group roll at the same time. Don't mix the dice: \tt{Focus} and \tt{Stress} apply individually.
         \item Remove extra dice added through \texttt{Focus}.
         \item Use \texttt{Stress} if any.
@@ -72,11 +72,11 @@ You can assign damage dice to combatants as long as each of them has no more tha
 %       if the order ought to be entirely removed.
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
-        \item Each side choses which dice too parry, after that no more parrying is allowed
-        \item Each side interprets their dice: damage, gambit or nothing 
-        \item Each side resolves Gambits and assigns damage one by one in any order
-        \item At any point \texttt{Deny} \texttt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded. \texttt{Deny} can't be denied
-        \item At any point \texttt{Focus} \texttt{Feat} can be used instead of interpreting a die, it can't be \texttt{parried} or \texttt{Denied}
+        \item Each side choses which dice too parry, after that no more parrying is allowed.
+        \item Each side interprets their dice: damage, gambit or nothing.
+        \item Each side resolves Gambits and assigns damage one by one in any order.
+        \item At any point \texttt{Deny} \texttt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded. \texttt{Deny} can't be denied.
+        \item At any point \texttt{Focus} \texttt{Feat} can be used instead of interpreting a die, it can't be \texttt{parried} or \texttt{Denied}.
     \end{enumerate}
 }
 
@@ -96,15 +96,13 @@ After each die is interpreted, calculate damage for each combatant.
 \label{sec:wounded}
 
 The attack’s \texttt{Damage} is split between the
-target’s \texttt{Guard} and their \texttt{Vigor} at the target's discretion; both are reduced by the respective amount.
+target’s \texttt{Guard} and their \Mi{} at the target's discretion; both are reduced by the respective amount.
 
-\textbf{If} their \texttt{Vigor} is unchanged -- they evade the \texttt{Attack}, otherwise -- they are wounded.
+\textbf{If} their \Mi{} is unchanged -- they evade the \texttt{Attack}, otherwise -- they are \texttt{Wounded}.
 
-\textbf{If} they are wounded and \texttt{Guard} did not change -- they receive a \texttt{Scar}, see p. \pageref*{scars}.
+\textbf{If} \texttt{Damage} to \texttt{Might} causes an \texttt{Injury}, -- fill the \texttt{Injury slot}, record the damage die, roll a \tt{Scar} and apply \texttt{Affliction}, see p. \pageref*{sec:injuries}.
 
-\textbf{If} \texttt{Damage} to \texttt{Might} causes an \texttt{Injury}, -- fill the \texttt{Injury slot}, record the damage die, roll a \tt{Scar} and apply \texttt{Affliction}, see p. \pageref*{sec:injuries} and \pageref*{sec:affliction}.
-
-\textbf{If} a knight is injured and has no required injury slot left, they are \textbf{Slain}.
+\textbf{If} a knight is injured and has no required injury slots left, they are \textbf{Slain}.
 
 Victims are only \textbf{Slain}, \texttt{Wounded} or \texttt{Injured} if the Virtue was reduced by \texttt{Damage}, never as a result of \emph{Virtue Loss}.
 

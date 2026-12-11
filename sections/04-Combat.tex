@@ -14,30 +14,39 @@ they rest.
 \begin{itemize}[nosep, leftmargin=*]
     \item Use before rolling a melee \texttt{Attack}.
     \item The \texttt{Attack} gains either \texttt{+1d12} or \texttt{Blast}.
-    \item Pass \texttt{Vigor} save or become \texttt{Fatigued}.
+    \item Pass \Mi{} save or become \texttt{Fatigued}.
 \end{itemize}
-\paragraph{Focus.} \textit{Create an opening to exploit}
+\paragraph{Impale.} \textit{Bypass all defenses}
+\begin{itemize}[nosep, leftmargin=*]
+    \item Use before rolling an \texttt{Attack}.
+    \item Instead of rolling your weapon dice, set them to their maximum values
+    \item Pass \Fi{} save or become \texttt{Fatigued}.
+\end{itemize}
+\paragraph{Exploit.} \textit{Create an opening to act}
 \begin{itemize}[nosep, leftmargin=*]
     \item Use after rolling an \texttt{Attack}.
     \item Perform a Gambit without using a die.
-    \item Pass \texttt{Clarity} save or become \texttt{Fatigued}.
+    \item Pass \Cl{} save or become \texttt{Fatigued}.
 \end{itemize}
 
 \paragraph{Deny.} \textit{Rebuff an attack before it lands}
 \begin{itemize}[nosep, leftmargin=*]
     \item Use after an \texttt{Attack} roll against you or an ally within arm’s reach.
     \item Discard one Attack die from the roll.
-    \item Pass \texttt{Spirit} save or become \texttt{Fatigued}.
+    \item Pass \Wi{} save or become \texttt{Fatigued}.
 \end{itemize}
 }
-Moreover, \textbf{no spell} can be cast until \texttt{Fatigue} is cleared:
-wait until combat ends or spend \texttt{4} Hope.
+
+\paragraph{Fatigue} prevents Feats, spells and arcana. 
+You can try to clear it in the beginning of your turn by attempting to pass the failed save again.
+
+% TODO: update character sheet for marking virtue save failed. 
 
 \subsection*{Attack properties}
 
-\paragraph{Impaired} attack rolls d4.
+\paragraph{Impaired} attack or weapon rolls d4.
 
-\paragraph{Blast} attack targets everybody in the affected area,
+\paragraph{Blast} attack or weapon targets everybody in the affected area,
 adding attackers weapon dice for each target. 
 
 % TODO: clarify about receiving damage for those attacking at range
@@ -45,7 +54,7 @@ adding attackers weapon dice for each target.
 \paragraph{Ranged} attacks are only possible if you are not engaged in melee combat. 
 
 \begin{itemize}[nosep, leftmargin=*]
-    \item \textbf{Precise aim} allows to target somebody for a lethal wound. Pass a \texttt{Clarity} save to treat your weapon dice from a single source(weapon or spell) as if they rolled their maximum. On fail -- you miss. 
+    \item \textbf{Precise aim} allows to target somebody for a lethal wound. Pass a \Cl{} save to treat your weapon dice from a single source(weapon or spell) as if they rolled their maximum. On fail -- you miss. 
     \item \textbf{Reliable shot} choose a brawling group and add your weapon dice to the attack against your enemies. If the target is outside of all brawling groups -- resolve your attack as if the pool of weapon dice from the defending side is empty.
 \end{itemize}
 
@@ -56,7 +65,7 @@ adding attackers weapon dice for each target.
 Attackers can discard any number of dice in \texttt{Attack Roll} with value 4 or higher to perform \texttt{Gambits}, each one causing one of the effects below.
 The affected foe must be in the same brawling group as the attacker.
 
-For gambits other than \texttt{Bolster}, \texttt{Step Back}, \texttt{Move} and \texttt{Makeshift treatment}, the target receives a \texttt{Vigor Save} to ignore the effect.
+For gambits other than \texttt{Bolster}, \texttt{Step Back}, \texttt{Move} and \texttt{Makeshift treatment}, the target receives a \texttt{Might Save} to ignore the effect.
 
 \colbox{
 \begin{itemize}[nosep, leftmargin=*]
@@ -68,6 +77,7 @@ For gambits other than \texttt{Bolster}, \texttt{Step Back}, \texttt{Move} and \
     \item \textbf{Trap} a shield until your next turn
     \item \textbf{Dismount} a foe(add \texttt{d6} to damage dice)
     \item \textbf{Step back} keeping defense up(\texttt{+1} GD)
+    \item \textbf{Change gear} in a split second
     \item \textbf{Makeshift treatment} of your or an ally's injury within arm’s reach.
     \item \textbf{Other effect} of a similar level of impact
 \end{itemize}
@@ -79,16 +89,16 @@ If a die of \texttt{8} or higher is used in melee, then a Strong Gambit is perfo
     \item \textbf{Greater effect} such as disarming an item, breaking a wooden shield, or removing a helm. \emph{Bolster} and \emph{Step Back} are not affected.
 \end{itemize}
 
-\paragraph{Makeshift treatment} \texttt{Gambit} allows one character to tend another one, or to tend themselves.
-
-Pass a \tt{Combined Virtues Save} of \Fi{} of the one who treats and \Wi{} of the treated.
-If successful -- \tt{injure} is marked as \tt{tended} and its \texttt{affliction} no longer applies.
-
 \paragraph{Move} gambit allows to break from melee without consequences for you or your allies.
+
+\paragraph{Change gear} gambit allows for you or your ally at arms reach to swap two items between your combined \tt{Peripheral} slots or free one \tt{Peripheral} slot and equip it back with an item you have.
+
+\paragraph{Makeshift treatment} \texttt{Gambit} allows treating affliction of somebody or of yourself. If target is blackedout you can choose to wake them up.
+
+Pass a \tt{Combined Virtues Save} of \Fi{} of the one who treats and \Wi{} of the treated to \tt{tend} \tt{injure} and its \texttt{affliction}. 
 
 \subsection*{Death}
 
-Even the boldest can die a sudden or ignoble death. Prepare yourself for this.
-When a player character dies, that player creates a new one, and they are added to the Company as quickly as possible.
+Even the boldest and the bravest can die a sudden or ignoble death. Prepare yourself for this.
 
 \end{multicols*}
