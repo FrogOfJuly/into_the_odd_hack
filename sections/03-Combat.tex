@@ -53,7 +53,8 @@ It is up to the Referee to determine who has the ability to parry.
 
 \paragraph*{Interpretation of the attack dice} starts with parries, after that each die is used to assign damage, perform a gambit or do nothing. 
 
-You can assign damage dice to combatants as long as each of them has no more than one. See steps below for details.
+You can assign damage dice to combatants as long as each of them has no more than one. 
+See steps below for details.
 \fixme{Consider feedback in commemnts}{Combat round feedback}
 % [x] TODO: unclear what to do with low dice(below 4)
 % [x] TODO: unclear that you can assign each unit in a group a damage die.
@@ -76,28 +77,28 @@ You can assign damage dice to combatants as long as each of them has no more tha
         \item At any point \tt{Deny} \tt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded. \tt{Deny} can't be denied.
         \item At any point \tt{Focus} \tt{Feat} can be used instead of interpreting a die, it can't be \tt{parried} or \tt{Denied}.
     \end{enumerate}
-}
+} 
+After each die is interpreted, calculate damage for each combatant.
 
 \fixme{maybe bolstering should increase assigned damage by 1 for each combatant who already takes damage}{Strong versions of bolstering and stepback}
 
-After each die is interpreted, calculate damage for each combatant.
-
 \paragraph{Blocking with a shield} prevents incoming damage. Roll shield's depletion die and reduce damage by value rolled. \tt{Downface} depletion die if damage is still non-zero.
+
+\paragraph{Dodging} damage reduces it by \tt{1} for each point of \tt{Dodge} spent.
 
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
         \item Increase assigned \tt{Damage} by \tt{1} for each \tt{Bolstering} performed by the other side targeting them.
-        \item Attempt blocking it with a shield
-        \item Subtract their total \tt{Armour score}.
-        \item The Attack causes that much \tt{Damage} to them.
+        \item Either \textbf{Block} or \textbf{Dodge}.
+        \item Subtract target's total \tt{Armour score}.
+        \item The Attack causes that much \tt{Damage}.
     \end{enumerate}
 }
 
 \subsection*{Damage}
 \label{sec:wounded}
 
-The attack’s \tt{Damage} is split between the
-target’s \tt{Dodge} and their \Mi{} at the target's discretion; both are reduced by the respective amount.
+Reduce combatant's \Mi{} by the attack’s \tt{Damage}.
 
 \textbf{If} their \Mi{} is unchanged -- they evade the \tt{Attack}, otherwise -- they are \tt{Wounded}.
 
