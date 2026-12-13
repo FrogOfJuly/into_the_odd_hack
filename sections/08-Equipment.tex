@@ -12,60 +12,97 @@ Weapons have properties to reflect their behavior.
 \begin{itemize}[nosep, leftmargin=*]
     \item \textbf{Hefty} weapons require one hand. Only one such item can be wielded at once. 
     \item \textbf{Heavy} weapons require both hands
-    \item \textbf{Long} weapons are \textbf{Heavy} and are \texttt{Impaired} in confined environments.
+    \item \textbf{Long} weapons are \textbf{Heavy} and are \tt{Impaired} in confined environments.
     \item \textbf{Slow} weapons cannot be used if the attacker has moved this turn.
     \item \textbf{Nimble} weapons allow \tt{Move} and \tt{Step back} gambit to discard any die, instead of \tt{4+}.
 \end{itemize}
-Melee hefty weapons can be two-handed: add its lowest weapon die to the attack and \texttt{Downface} it.
+Weapons that consume ammo have the following ammunition types. Ammo must be equipped when shooting.
+
+\begin{itemize}[nosep, leftmargin=*]
+    \item[\ding{248}] \textbf{Arrows} come in \D{12}.
+    \item[\ding{248}] \textbf{Blots} come in \D{10}.
+    \item[\ding{248}] \textbf{Stones} for \tt{slings} come in \D{12}.
+\end{itemize}
 
 \paragraph{Common Weapons.}
 \begin{itemize}[nosep, leftmargin=*]
-    \item [$\bullet$] Pitchfork, hatchet, simple tools: \texttt{d6 hefty}
-    \item [$\bullet$] Staff, logging axe, pick: \texttt{d8 long, slow}
-    \item [$\bullet$] Club, handaxe, hand weapons: \texttt{d6}
-    \item [$\bullet$] Dagger, sickle, nimble weapons: \texttt{d6 nimble}
-    \item [$\bullet$] Spear, mace, axe, hefty weapons: \texttt{d8 hefty}
-    \item [$\bullet$] Billhook, long weapons: \texttt{d10 long}
-    \item [$\bullet$] Sling: \texttt{d4 hefty, nimble}
-    \item [$\bullet$] Javelin: \texttt{d6 hefty}
+    \item Pitchfork, hatchet, simple tools: \tt{d6 hefty}
+    \item Staff, logging axe, pick: \tt{d8 long, slow}
+    \item Club, handaxe, hand weapons: \tt{d6}
+    \item Dagger, sickle, nimble weapons: \tt{d6 nimble}
+    \item Spear, mace, axe, hefty weapons: \tt{d8 hefty}
+    \item Billhook, long weapons: \tt{d10 long}
+    \item Sling: \tt{d4 hefty, nimble, stones}
+    \item Javelin: \tt{d6 hefty}
 \end{itemize}
 \paragraph{Uncommon Weapons.}
 \begin{itemize}[nosep, leftmargin=*]
-    \item [$\bullet$] Shortbow: \texttt{d6 hefty}
-    \item [$\bullet$] Shortsword: \texttt{2d6 nimble}
-    \item [$\bullet$] Longbow: \texttt{d8 heavy, slow}
+    \item Shortbow: \tt{d6 hefty, arrows}
+    \item Shortsword: \tt{2d6 nimble}
+    \item Longbow: \tt{d8 hefty, slow, arrows}
 \end{itemize}
 \paragraph{Specialist Weapons.}
 \begin{itemize}[nosep, leftmargin=*]
-    \item [$\bullet$] Mace: \tt{d8 hefty}, \tt{+2d6} vs armour
-    \item [$\bullet$] Warhammer: \texttt{d8 hefty}, \tt{+d10} vs armour
-    \item [$\bullet$] Maul: \tt{d10 + 2d4 long}, \tt{+d6} vs armour
-    \item [$\bullet$] Scimitar: \texttt{2d6}, \tt{+d6} vs unarmoured
-    \item [$\bullet$] Pilum: \tt{d6 hefty}, \tt{+2d4} vs shields 
+    \item Mace: \tt{d8 hefty}, \tt{+2d6} vs metal
+    \item Warhammer: \tt{d8 hefty}, \tt{+d10} vs metal
+    \item Maul: \tt{d10 + 2d4 long}, \tt{+d6} vs metal
+    \item Scimitar: \tt{2d6}, \tt{+d6} vs unarmoured
+    \item Pilum: \tt{d6 hefty}, \tt{+2d4} vs shields 
 \end{itemize}
 \paragraph{Rare Weapons.}
 \begin{itemize}[nosep, leftmargin=*]
-    \item [$\bullet$] Longsword: \texttt{2d8 hefty, nimble}
+    \item [$\bullet$] Longsword: \tt{2d8 hefty, nimble}
     \item [$\bullet$] Bastardsword: \tt{2d8 hefty}, \tt{+d8} two-handed
-    \item [$\bullet$] Greatsword: \texttt{2d10 long, slow}
-    \item [$\bullet$] Curvebow: \texttt{2d6 long, slow}
-    \item [$\bullet$] Crossbow: \texttt{2d8 heavy, slow}
+    \item [$\bullet$] Greatsword: \tt{2d10 long, slow}
+    \item [$\bullet$] Curvebow: \tt{2d6 long, slow, arrows}
+    \item [$\bullet$] Crossbow: \tt{2d8 heavy, slow, bolts}
 \end{itemize}
 
 \newcolumn
 
-\subsection*{Armour and shields}
+\subsection*{Armour}
 
-\paragraph{Armour.} Generally, each of the three layers of armour gives an additional armour point, up to \texttt{A4} with a shield.
-Steel protection is rare, so helms, plates and chainmail are very valuable assets.
+\paragraph{Armour} is layered. Each of the three layers gives an additional armour point, up to \tt{A3}.
+Steel protection is rare, so helms, plates and chainmail are very valuable assets. 
 \begin{itemize}[nosep, leftmargin=*]
     \item[\ding{56}] Coat: A1 (mail, gambeson, flexible armour suitable for general wear or beneath plates)
     \item[\ding{56}] Helm: A1 (kettle, nasal, bucket, coif)
     \item[\ding{56}] Steel plates: A1 
 \end{itemize}
+Each of them must occupy a \tt{Vital Inventory Slot} to have an effect. 
 
-\paragraph{Shields.} Takes one hand, gives one point in armour, common to find. It has \texttt{d4} weapon die.
+\
 
-Spiked shields are uncommon and turn that die into \texttt{d6}, but you lose an additional point of \tt{Dodge}.
+\colbox{
+    \begin{itemize}[nosep, leftmargin=*]
+        \item Wearing armour is exhausting, \tt{-1} \tt{Dodge} per Armour point.
+        \item Unarmoured fighters leverage dexterity for short term gains, \tt{+2} \tt{Dodge} if no armour or shield.
+    \end{itemize}
+}
+
+\paragraph{Full Plate Armour} is the most advanced form of protection.
+If your character has a coat, a helm and steel plates equipped, they may equip additional steel plates into up to two \tt{Peripheral Item Slots} for additional point of armour each. 
+
+That completes plate armour, making it \tt{A5}.
+Almost nobody can harm you without completely exhausting you first.
+
+\subsection*{Shields} 
+
+Take one hand and provide an ability to block incoming attacks, but breaks when fully depletes.
+
+\fixme{Describe depletion dice for shields and you block with them.}{Depletion dice for shields}
+
+\begin{itemize}[nosep, leftmargin=*]
+    \item Wooden shield: \d{4}, \D{4}
+    \item Spike shield: \d{6}, \D{4}, \tt{-1} \tt{Dodge}
+    \item Metal shield: \d{4}, \D{6}
+    \item Spike metal shield: \d{6}, \D{6}, \tt{-2} \tt{Dodge}
+    \item Tower shield: \d{1}, \D{8}, \tt{hefty}, \tt{-1} \tt{Dodge}
+    \item Metal tower shield: \d{1}, \D{10}, \tt{hefty}, \tt{-2} \tt{Dodge}
+    \item Buckler: \d{1}, \D{4}, \tt{nimble}
+\end{itemize}
+
+Tower shield can provide protection passively when stored on your back, occupying \tt{Vital Inventory Slot}. Then, even if your hands are occupied, you can block ranged projectiles. 
+
 
 \end{multicols*}

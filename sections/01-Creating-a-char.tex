@@ -3,19 +3,19 @@
 \begin{multicols*}{2}
 
 \paragraph{Character creation} starts by rolling \tt{d6 + d12} five times; record not only the sum, but also individual values of each die.
-Each of those rolls determines one of the \texttt{Virtues}; you choose which is which and discard the remaining one. 
+Each of those rolls determines one of the \tt{Virtues}; you choose which is which and discard the remaining one. 
 % You can use a character sheet on page \pageref*{sec:ch_sheet}.
 
-Then, determine the character's \texttt{Body Slots}, \texttt{Dodge}, \texttt{Focus}, \texttt{Stress} and \tt{Movement speed} according to the steps below.
+Then, determine the character's \tt{Inventory Slots}, \tt{Dodge}, \tt{Focus}, \tt{Stress} and \tt{Movement speed} according to the steps below.
 
 \colbox{
 \begin{itemize}[leftmargin=*]
-    \item[\ding{170}] Half, rounded up, of \texttt{d12} you assigned to \Mi{} is the amount of \texttt{Periphery Inventory Slots} the character has.
-    \item[\ding{170}] Half, rounded up, of \texttt{d6} you assigned to \Mi{} is the amount of \texttt{Vital Inventory Slots} the character has.
-    \item[\textdagger] The third, rounded up, of your \Fi{} is maximum \texttt{Dodge} the character has.
+    \item[\ding{170}] Half, rounded up, of \tt{d12} you assigned to \Mi{} is the amount of \tt{Periphery Inventory Slots} the character has.
+    \item[\ding{170}] Half, rounded up, of \tt{d6} you assigned to \Mi{} is the amount of \tt{Vital Inventory Slots} the character has.
+    \item[\textdagger] The third, rounded up, of your \Fi{} is maximum \tt{Dodge} the character has.
     \item[\textdagger] If your \Fi{} is more than \tt{10} your movement speed is \tt{35ft} per turn, otherwise it is \tt{25ft} per turn.
-    \item[\ding{84}] The value of \texttt{d6} you assigned to \Cl{} is maximum \texttt{Focus} the knight has.
-    \item[\ding{118}] Half, rounded up, of \texttt{d12} you assigned to \Wi{} is maximum \texttt{Stress} the knight can endure before suffering a \texttt{Trauma}, minimum is \texttt{2}.
+    \item[\ding{84}] The value of \tt{d6} you assigned to \Cl{} is maximum \tt{Focus} the knight has.
+    \item[\ding{118}] Half, rounded up, of \tt{d12} you assigned to \Wi{} is maximum \tt{Stress} the knight can endure before suffering a \tt{Trauma}, minimum is \tt{2}.
 \end{itemize}
 }
 
@@ -35,7 +35,7 @@ You either spend time to swap your gear or make do with the things you have at h
 They also represent character's capacity for sustaining \tt{Injuries}. 
 \tt{Periphery slots} represent limbs and \tt{Vital slots} represent body and head.
 
-% TODO: put this somewhere into damage or combat
+\fixme{Put states of injury somewhere into damage or combat}{Inventory slots states}
 
 % \colbox{
 % \begin{itemize}[nosep, leftmargin=*]
@@ -50,14 +50,14 @@ They also represent character's capacity for sustaining \tt{Injuries}.
 
 % Each injury could be:
 % \begin{itemize}[nosep, leftmargin=*]
-%     \item \textbf{Untreated} \texttt{injury} applies \texttt{Affliction}(p.\pageref*{sec:injuries})
-%     \item \textbf{Treated}(p.\pageref*{sec:combat}, \pageref*{sec:healing}) \texttt{injury} occupies the slot, but does not apply \texttt{Affliction}
-%     \item \textbf{Cured} \texttt{injury} is removed entirely and through suffering your character receives a \tt{Revelation}(p.\pageref*{sec:revelations}).
+%     \item \textbf{Untreated} \tt{injury} applies \tt{Affliction}(p.\pageref*{sec:injuries})
+%     \item \textbf{Treated}(p.\pageref*{sec:combat}, \pageref*{sec:healing}) \tt{injury} occupies the slot, but does not apply \tt{Affliction}
+%     \item \textbf{Cured} \tt{injury} is removed entirely and through suffering your character receives a \tt{Revelation}(p.\pageref*{sec:revelations}).
 % \end{itemize}
 
-\paragraph{Occupied Inventory slots,} once adrenaline wears off and the scene or combat ends, are unusable until they are cleared.
+\paragraph{Inventory slots occupied by injuries,} once adrenaline wears off and the scene or combat ends, can't hold items until they are restored by healing(see p. \pageref*{sec:healing}).
 
-When all \tt{Body slots} are occupied the character is bedridden. If a character suffers an injury that does not have a slot to occupy that character is \textbf{Slain}.
+When all \tt{Inventory slots} are occupied the character is bedridden. If a character suffers an injury that does not have a slot to occupy -- that character is \textbf{Slain}.
 
 \subsection*{Choose Origin}
 
@@ -65,7 +65,7 @@ Choose one trait(see p.\pageref*{sec:traits}) that describes how life of your ch
 
 \subsection*{Choose Identity}
 
-You tap into martial prowess and become a \textbf{Knight}(p.\pageref*{sec:knight}), or lay your life on the altar of alchemy and be an \textbf{Apothecary}(p.\pageref*{sec:apothecary}).
+You tap into martial prowess and become a \textbf{Knight}(see p.\pageref*{sec:knight}), or lay your life on the altar of alchemy and be an \textbf{Apothecary}(see p.\pageref*{sec:apothecary}).
 
 The Realm is not strange to magic and some folks employ it during their endeavours. One might be a \textbf{Spellweaver}(see p.\pageref*{sec:spellweaving}) or a \textbf{Witch}(see p.\pageref*{sec:witchcraft}). 
 
@@ -78,10 +78,10 @@ At character creation you can choose one trait of origin and one identity. If yo
 \subsection*{Choose Passion} 
 
 Something dear to your character's heart, or something weird that allows them to shrug off a failure.
-Indulging a Passion restores \Wi{} and \texttt{Spellweaving} dice (p.\pageref*{sec:spellweaving}). Consult with your Referee if in doubt.
+Indulging a Passion restores \Wi{} and \tt{Spellweaving} dice (see p.\pageref*{sec:spellweaving}). Consult with your Referee if in doubt.
 
 \subsection*{Weapons \& Gear}
-TODO: describe how
+\fixme{Describe how to choose gear if you lack identity}{Gear choice}
 
 % When picking gear for your character, consult with the Referee, but the rule of thumb is as follows: you have a budget of \tt{12} points; these points can be spent on weapons and armour. 
 

@@ -20,8 +20,8 @@ Sharp mind, deep focus, clear thoughts.
 \textbf{Will.}
 Unyielding resolve, disarming smile, sparking eyes.
 
-\paragraph{To pass a Virtue Save,} roll a \texttt{d20} equal to or below the
-relevant \texttt{Virtue}. Failure means negative
+\paragraph{To pass a Virtue Save,} roll a \tt{d20} equal to or below the
+relevant \tt{Virtue}. Failure means negative
 consequences, not always a failed action. 
 This is a primary way to determine the outcome of actions which can fail.
 
@@ -33,30 +33,48 @@ You influence this roll by spending \tt{Focus} and gaining \tt{Stress}.
 
 Non-combat dangers inflict virtues loss. 
 
-\textbf{At 0 Might} you are \texttt{Exhausted} and cannot Attack or cast spells if you have moved this turn.
+\textbf{At 0 Might} you are \tt{Exhausted} and cannot Attack or cast spells if you have moved this turn.
 
-\textbf{At 0 Finesse} you are \texttt{Exposed} and treated as having \texttt{0} \texttt{Dodge}.
+\textbf{At 0 Finesse} you are \tt{Exposed} and treated as having \tt{0} \tt{Dodge}.
 
-\textbf{At 0 Clarity} you are \texttt{Disorientated} and take additional \tt{d8} damage from all sources.
+\textbf{At 0 Clarity} you are \tt{Disorientated} and can't \tt{fight back} when attacked.
 
-\textbf{At 0 Will} your attacks are \texttt{Impaired}.
+\textbf{At 0 Will} your attacks are \tt{Impaired}.
 
 \subsection*{Movement}
 
-In combat or during a chase, one might want to track how fast a given character can traverse landscape around them. 
+In combat or during a chase, one might want to track how fast a given character can move. 
+That speed is determined by \Fi{} at character creation and gives a move budget for a single turn.
 
-Also, Move gambit and other ways to move again after movement phase do not give you any additional movement, they just allow you to move again. 
-More movement comes from spending \tt{Focus} and \tt{Stress}.
+Move gambit and other ways to move again after movement phase do not give any additional speed, they just allow to move again. 
 
-Focus and Stress can be spend to run faster.
-
-Finesse determines how fast you run.
+Once \textbf{per turn} a character can spend \tt{Focus} and \tt{Stress} to move faster. Roll \tt{d20} with advantage per \tt{Focus} point spent beyond the first one. 
+Do the same for \tt{Stress}, add results together -- that's how many more feet they can move this turn. 
 
 \newcolumn
 
-\subsection*{Tracking spendables \& utilities}
+\subsection*{Depletion dice}
 
-Describe how arrows, bolts and darts act regarding their tracking.
+Tracking spendable items is done by means of \tt{Depletion Dice}. For arrows it starts at \tt{d12} and each time you use an item -- roll its depletion die. 
+If you roll \tt{1} or \tt{2} -- \tt{Downface} it. 
+When you can't downface it anymore -- the ammo is depleted, you have no more left. The \tt{d1} always depletes when used and represents one last use.
+
+
+In order to represent that the certain die is a depletion die the $\Delta$ symbol is used, so for arrows its \D{12}, for food its  \D{20}(\tt{d20} downfaces into \tt{d12}). 
+A single depletion die represents "one item" of supplies for inventory management purposes.
+
+You can merge and split those dice in pairs: duplicate a depletion die and \tt{Downface} both or discard one duplicate and \tt{Upface} one that remains. 
+The restriction is that you can't go beyond "storage capacity" of an item -- faceness of the depletion die it starts with. 
+Look for those values on p. \pageref*{sec:gear}.
+
+
+\paragraph{Ammunition, Food and Water} usage can be planned for in advance. 
+If you have at least \tt{d4} of the item, instead of tracking individual uses -- downface its depletion die and for the next scene or combat skip usage rolls. 
+
+Some common sense is advised, it is strange to feed the whole village with \tt{d4} of food, for example. 
+But ideal to feed a Company of four, see p. \pageref*{sec:depletion_numbers} for expected number of usages.
+
+\subsection*{Utility items}
 
 Describe how your character knows more about their surroundings and pick utility equipment better than you. 
 You, instead of actual items, have wildcards that you can use as a given utility item, like shovel, ladder, rope and so on. 

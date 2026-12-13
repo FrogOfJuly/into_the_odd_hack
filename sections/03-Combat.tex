@@ -3,12 +3,11 @@
 
 \begin{multicols*}{2}
 
-% TODO: unclear that action and gambit are not mutually exclusive, but spell is
 \paragraph{Turn} is enough time to Move and then
 perform an Action. Action could be an attack, a spell or a standalone gambit without an attack die. 
 
 Characters that are close -- attack together. Those who are on receiving end fight back as a group during the same turn.
-% Only those who's turn it is can move without employing \texttt{Move} gambit.
+% Only those who's turn it is can move without employing \tt{Move} gambit.
 
 They are split into local brawling groups. It is up to the Referee to decide their boundaries. 
 Two sides, attackers and defenders, are treated as if they perform attacks against each other at the same time. They interact with \tt{Deny} \tt{Feat} and \tt{Parry}.
@@ -27,20 +26,20 @@ When last combatant retreats -- they suffer an opportunity attack that consists 
 
 You can coordinate the retreat, then you suffer the same opportunity attack, but as a group. The number of those \tt{d8}s can't exceed the number of enemies you flee from.
 
-% If you break from melee with a \texttt{Move} gambit -- there are no penalties.
+% If you break from melee with a \tt{Move} gambit -- there are no penalties.
 
-% TODO: it is probably more consistent when combatants on the other side contribute their weapon dice 
+\fixme{it is probably more consistent when combatants on the other side contribute their weapon dice}{Opportunity attack damage dice}
 
 \subsection*{Melee attacks}
 
-To attack -- take the \texttt{Weapon Dice} noted on your weapon(s), shield, and granted by bonuses and go through the steps below. 
+To attack -- take the \tt{Weapon Dice} noted on your weapon(s), shield, and granted by bonuses and go through the steps below. 
 
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
-        \item Declare and spend \texttt{Focus}.
+        \item Declare and spend \tt{Focus}.
         \item Those attacking in the same group roll at the same time. Don't mix the dice: \tt{Focus} and \tt{Stress} apply individually.
-        \item Remove extra dice added through \texttt{Focus}.
-        \item Use \texttt{Stress} if any.
+        \item Remove extra dice added through \tt{Focus}.
+        \item Use \tt{Stress} if any.
     \end{enumerate}
 }
 
@@ -49,15 +48,13 @@ Attackers and defenders both go through these steps gathering opposing dice pool
 \paragraph*{Parrying} can be performed by discarding a die that rolled its maximum value from your pool to reroll a die from the opposing pool as long as that die has its value below its maximum.
 
 It is up to the Referee to determine who has the ability to parry.
-% TODO: steps are different if the parry works this ^ way
-% [x] TODO: unclear that one by one means interleaving with the defender
 
 \newcolumn
 
 \paragraph*{Interpretation of the attack dice} starts with parries, after that each die is used to assign damage, perform a gambit or do nothing. 
 
 You can assign damage dice to combatants as long as each of them has no more than one. See steps below for details.
-
+\fixme{Consider feedback in commemnts}{Combat round feedback}
 % [x] TODO: unclear what to do with low dice(below 4)
 % [x] TODO: unclear that you can assign each unit in a group a damage die.
 
@@ -70,40 +67,44 @@ You can assign damage dice to combatants as long as each of them has no more tha
 % TODO: make parry discard the die with least value instead of making it a choice. 
 %       Then only Deny will be order dependent, but it also can be shifted to before interpretation 
 %       if the order ought to be entirely removed.
+
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
         \item Each side choses which dice too parry, after that no more parrying is allowed.
         \item Each side interprets their dice: damage, gambit or nothing.
         \item Each side resolves Gambits and assigns damage one by one in any order.
-        \item At any point \texttt{Deny} \texttt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded. \texttt{Deny} can't be denied.
-        \item At any point \texttt{Focus} \texttt{Feat} can be used instead of interpreting a die, it can't be \texttt{parried} or \texttt{Denied}.
+        \item At any point \tt{Deny} \tt{Feat} can be used to stop a parry or die interpretation. Denied die is discarded. \tt{Deny} can't be denied.
+        \item At any point \tt{Focus} \tt{Feat} can be used instead of interpreting a die, it can't be \tt{parried} or \tt{Denied}.
     \end{enumerate}
 }
 
-% TODO: maybe bolstering should increase assigned damage by 1 for each combatant who already takes damage
+\fixme{maybe bolstering should increase assigned damage by 1 for each combatant who already takes damage}{Strong versions of bolstering and stepback}
 
 After each die is interpreted, calculate damage for each combatant.
 
+\paragraph{Blocking with a shield} prevents incoming damage. Roll shield's depletion die and reduce damage by value rolled. \tt{Downface} depletion die if damage is still non-zero.
+
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
-        \item Increase assigned \texttt{Damage} by \texttt{1} for each \texttt{Bolstering} performed by the other side targeting them.
-        \item Subtract their total \texttt{Armour score}.
-        \item The Attack causes that much \texttt{Damage} to them.
+        \item Increase assigned \tt{Damage} by \tt{1} for each \tt{Bolstering} performed by the other side targeting them.
+        \item Attempt blocking it with a shield
+        \item Subtract their total \tt{Armour score}.
+        \item The Attack causes that much \tt{Damage} to them.
     \end{enumerate}
 }
 
 \subsection*{Damage}
 \label{sec:wounded}
 
-The attack’s \texttt{Damage} is split between the
-target’s \texttt{Guard} and their \Mi{} at the target's discretion; both are reduced by the respective amount.
+The attack’s \tt{Damage} is split between the
+target’s \tt{Dodge} and their \Mi{} at the target's discretion; both are reduced by the respective amount.
 
-\textbf{If} their \Mi{} is unchanged -- they evade the \texttt{Attack}, otherwise -- they are \texttt{Wounded}.
+\textbf{If} their \Mi{} is unchanged -- they evade the \tt{Attack}, otherwise -- they are \tt{Wounded}.
 
-\textbf{If} \texttt{Damage} to \texttt{Might} causes an \texttt{Injury}, -- fill the \texttt{Injury slot}, record the damage die, roll a \tt{Scar} and apply \texttt{Affliction}, see p. \pageref*{sec:injuries}.
+\textbf{If} \tt{Damage} to \tt{Might} causes an \tt{Injury}, -- fill the \tt{Injury slot}, record the damage die, roll a \tt{Scar} and apply \tt{Affliction}, see p. \pageref*{sec:injuries}.
 
 \textbf{If} a knight is injured and has no required injury slots left, they are \textbf{Slain}.
 
-Victims are only \textbf{Slain}, \texttt{Wounded} or \texttt{Injured} if the Virtue was reduced by \texttt{Damage}, never as a result of \emph{Virtue Loss}.
+% Victims are only \textbf{Slain}, \tt{Wounded} or \tt{Injured} if the Virtue was reduced by \tt{Damage}, never as a result of \emph{Virtue Loss}.
 
 \end{multicols*}

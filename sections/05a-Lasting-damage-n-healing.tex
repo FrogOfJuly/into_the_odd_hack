@@ -3,20 +3,26 @@
 \begin{multicols*}{2}
 
 \subsection*{Trauma} 
-When \texttt{Stress} reaches the limit a character can sustain, it causes \texttt{Trauma}: a footprint of a great effort in the form of a mental wound.
-\texttt{Trauma} fills any \texttt{Injury slot} and kills the character by a heart attack if they are out of them.
-It has neither damage die nor \texttt{Afflication} and is not considered an \texttt{Injury}. \textbf{You can have only one} \tt{Trauma} at any given time.
+When \tt{Stress} reaches the limit a character can sustain, coping mechanism causes \tt{Trauma}: a footprint of a great effort in the form of a mental wound.
+\tt{Trauma} fills any \tt{Injury slot} and kills the character by a heart attack if they are out of them.
+It has neither damage die nor \tt{Afflication} and is not considered an \tt{Injury}, but behaves like one in regarding inventory. 
 
-\paragraph{Mental breakdown} happens when \texttt{Stress} is full after roll is resolved and the character \textbf{does not} have \tt{Trauma} yet.
+\paragraph{Mental breakdown} can happen when character's \tt{Stress} is full.
+
+Player can choose for a character to suffer \tt{Trauma}, but only if the character \textbf{does not} already have one.
+\\
 
 \colbox{
     \begin{enumerate}[nosep, leftmargin=*]
         \item Reduce \tt{Stress} to \tt{0}.
-        \item Suffer \textbf{Trauma} by filling an \tt{Injury slot}.
+        \item Suffer \textbf{Trauma} by filling any \tt{Inventory slot}.
     \end{enumerate}
 }
 
-\paragraph{TODO:} can you take trauma to succeed any roll?
+\paragraph*{Moral Injury} is a irreversible consequence of pushing yourself beyond the limits of body and mind. Character is shaken by that experience to their core and changes noticeably.
+
+At any time player can choose to succeed the roll after failing it by sacrificing a \tt{Vital Inventory Slot}. 
+Moral injury occupies it forever and can not be removed. 
 
 \newcolumn
 
@@ -28,15 +34,16 @@ This is a tricky endeavour which usually requires a professional to accomplish a
 
 Still, in dire circumstances, a character can attempt to heal themselves or somebody else: pass a \tt{Combined Virtue Save} of the \Cl{} of the one healing and \Wi{} of the one healed.
 
-Anyone can endure only a \textbf{single} healing attempt per day. Free the \texttt{Inventory Slot} that was occupied by the healed \texttt{Injury}.
+Anyone can endure only a \textbf{single} healing attempt per day. Free the \tt{Inventory Slot} that was occupied by the healed \tt{Injury}.
 
 It is only natural to get tougher after suffering through the agony of medicine without painkillers. 
 
 \paragraph{After healing Severe Injury} roll recorded damage die twice. Compare the result with maximum of your \tt{Virtue} that corresponds to \tt{Affliction} of that \tt{Injury}. 
-If the result matches or exceeds that virtue -- increase it by \tt{1}.
+If there is no \tt{Affliction} -- you choose the virtue.
+If the result matches or exceeds that virtue's maximum -- increase it by \tt{1}.
 
 In case those dice rolled equal results you can also increase a secondary attribute as described below. 
-If the value rolled on both dice matches or exceeds \footnote{Use the total number of \tt{Inventroy Slots} in case of \Mi{}} it's maximum: 
+If the value rolled on both dice matches or exceeds its maximum\footnote{Use the total number of \tt{Inventroy Slots} in case of \Mi{}}: 
 
 \ 
 
@@ -54,7 +61,9 @@ If the value rolled on both dice matches or exceeds \footnote{Use the total numb
 \paragraph{After healing Lethal Injury} you receive a revelation. Roll \tt{d4}, roll \tt{d6} and consult the table on page \pageref*{sec:revelations}.
 
 \paragraph{Dealing with Trauma} removes it completely. 
-During your sleep, pass a \tt{Combined Virtue Save} of your \Cl{} and \Wi{} to successfully deal with \texttt{Trauma}. 
+During your sleep, pass a \tt{Combined Virtue Save} of your \Cl{} and \Wi{} to successfully deal with \tt{Trauma}. 
+
+\paragraph{Dealing with Moral Injuries} is impossible. If all \tt{Vital Inventory Slots} are occupied by Moral Injuries -- character must retire.
 
 
 

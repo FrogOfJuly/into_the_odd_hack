@@ -4,31 +4,55 @@
 
 Those are rare and hard to come by. One usually acquires such items as favours from skilled professionals.
 
-\paragraph{Remedy.}
+\paragraph{Remedy: \D{4}} 
 \begin{itemize}[nosep, leftmargin=*]
     \item[\ding{60}] \textbf{Sustenance} restores \Mi{}
     \item[\ding{60}] \textbf{Salve} restores \Fi{}
     \item[\ding{60}] \textbf{Stimulant} restores \Cl{}
     \item[\ding{60}] \textbf{Sacrament} restores \Wi{}
 \end{itemize} 
-Provide individual restoration by themselves, but can be shared with Company during \texttt{Short Rest}.
+Provide individual restoration by themselves, but can be shared with Company during \tt{Short Rest}.
 
-\paragraph{Physic.}
+\paragraph{Physic: \D{4}} 
 \begin{itemize}[nosep, leftmargin=*]
-    \item[\ding{60}] \textbf{Spur} replenishes \texttt{Focus} and restores up to \texttt{3} \texttt{Spellweaving} dice
-    \item[\ding{60}] \textbf{Sedative} removes \texttt{Stress}
+    \item[\ding{60}] \textbf{Spur} replenishes \tt{Focus} and restores up to \tt{3} \tt{Spellweaving} dice
+    \item[\ding{60}] \textbf{Sedative} removes \tt{Stress}
 \end{itemize}
 Can only be used by a single person. 
-\paragraph{Medicine.}
+\paragraph{Medicine: \D{6}} 
 \begin{itemize}[nosep, leftmargin=*]
     \item[\ding{60}] \textbf{Painkiller} removes \Mi{} save from injury treatment. 
     Allows treatment of an additional injury today while in effect. Wears off in an hour.
     \item[\ding{60}] \textbf{Hallucinogen} renders the knight unable to perform basic tasks for six hours and allows them to fight all their inner demons at once.
-    For each \texttt{Trauma}, they may roll a \Wi{} save. 
-    After each failed save, the corresponding \texttt{Trauma} worsens and changes the injury slot to lethal; otherwise, it's removed, and the knight receives a Quirk(p.\pageref*{sec:quirks}).
-    Can be taken during sleep.
+    For each \tt{Trauma}, pass a \Wi{} save to get rid of it. Can be taken during sleep.
+    
 \end{itemize}
 These also can only be used individually. 
+
+
+\newcolumn
+
+\subsection*{Depletion dice behavior}
+
+\begin{flushleft}
+  \rowcolors{2}{gray!25}{white}
+  \label{sec:depletion_numbers}
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        % \multicolumn{4}{|c|}{Depletion dice behavior}\\
+        % \hline
+        $\Delta$ & Use number & \tt{5\%} & \tt{95\%}\\
+        \hline
+        \D{1}  & \tt{1}       & \tt{1}  & \tt{1} \\
+        \D{4}  & \tt{2 - 4}   & \tt{2}  & \tt{6} \\
+        \D{6}  & \tt{3 - 9}   & \tt{3}  & \tt{12} \\
+        \D{8}  & \tt{5 - 15}  & \tt{5}  & \tt{19} \\
+        \D{10} & \tt{9 - 21}  & \tt{7}  & \tt{27} \\
+        \D{12} & \tt{13 - 21} & \tt{10} & \tt{37} \\
+        \D{20} & \tt{18 - 44} & \tt{15} & \tt{55} \\ 
+        \hline
+    \end{tabular}
+\end{flushleft}
 
 
 \end{multicols*}

@@ -11,8 +11,39 @@
 \usepackage{pdfpages}
 \usepackage{tikz}
 
+% {m} in tables
 \usepackage{array}
 
+% footnotes
+\usepackage[perpage]{footmisc}
+\newcommand\blfootnote[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}\footnote{#1}%
+  \addtocounter{footnote}{-1}%
+  \endgroup
+}
+
+% todos
+% \usepackage[enable]{easy-todo}
+% \newcommand\fixme[2]{\blfootnote{\todoii{#1}{#2}}}
+
+\usepackage[nomargin,noinline,draft]{fixme}
+\fxsetup{theme=color}
+
+\renewcommand\fixme[2]{\fxwarning{#2}}
+
+% roman numerals
+\usepackage{stackengine}
+\setstackEOL{\\}
+\newcounter{tmpctr}
+\newcommand\fancyRoman[1]{%
+  \setcounter{tmpctr}{#1}%
+  \setbox0=\hbox{\kern.2pt\textsf{\Roman{tmpctr}}}%
+  \setstackgap{S}{-.6pt}%
+  \Shortstack{\rule{\dimexpr\wd0+.1ex}{.7pt}\\\copy0\\
+              \rule{\dimexpr\wd0+.1ex}{.7pt}}%
+}
+% relative coords for tikz
 \makeatletter
 \def\parsecomma#1,#2\endparsecomma{\def\page@x{#1}\def\page@y{#2}}
 \tikzdeclarecoordinatesystem{page}{
@@ -74,6 +105,10 @@ contents={%
 \newcommand{\Cl}{\texttt{Clarity}}
 \newcommand{\Wi}{\texttt{Will}}
 
+\renewcommand{\d}[1]{\tt{d#1}}
+\newcommand{\D}[1]{$\Delta$\tt{#1}}
+
+
 \renewcommand{\tt}[1]{\texttt{#1}} 
 
 \begin{document}
@@ -90,7 +125,7 @@ contents={%
       \renewcommand{\contentsname}{}
       \tableofcontents
   }
-\newpage \thispagestyle{plain} \ % The empty page
+\newpage \thispagestyle{plain} \ \listoffixmes 
 \newpage \input{sections/02-Basic-rules.tex}
 \newpage \input{sections/02a-Basic-rules.tex}
 \newpage \input{sections/01-Creating-a-char.tex} 
@@ -103,16 +138,26 @@ contents={%
 \newpage \input{sections/06-Recovery.tex}
 
 \newpage \input{sections/07-Revelations.tex}
+
+\renewcommand{\arraystretch}{0.5}
 \newpage \input{sections/07a-Revelations.tex}
 \newpage \input{sections/07b-Revelations.tex}
+\renewcommand{\arraystretch}{1.5}
 
 \newpage \input{sections/08-Equipment.tex}
 \newpage \input{sections/08a-Equipment.tex}
 
+% Knight
+\newpage \input{sections/08b-Knighthood.tex}
+\newpage \input{sections/08c-Creating-a-Knight.tex}
+
+% Spellweaver
 \newpage \input{sections/09-Spellweaving.tex}
 \newpage \input{sections/10-Creating-a-Spellweaver.tex}
 \newpage \input{sections/11-Familiar-arcana.tex}
 \newpage \input{sections/12-Familiar-arcana.tex}
+
+% Witchcraft
 \newpage \input{sections/13-Witchcraft.tex}
 \newpage \input{sections/14-Creating-a-Witch.tex}
 \newpage \input{sections/15-Thaliat.tex}

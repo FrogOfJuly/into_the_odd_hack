@@ -11,38 +11,35 @@ When a character suffers \tt{Damage} in combat that reduces \Mi{} they might sus
 
 \colbox{
 \begin{itemize}[nosep, leftmargin=*]
-    \item[\ding{170}] If a character lost from \texttt{4} to half of their remaining \Mi{} through \texttt{Damage} -- take a \texttt{Severe Injury}. Record damage die and gain a \tt{Scar}.
-    \item[\textbf{\textdagger}] If a character lost half or more of their remaining \Mi{} -- take a \texttt{Lethal Injury}. Gain a \tt{Scar} and blackout.
+    \item[\ding{170}] If a character lost from \tt{4} to half of their remaining \Mi{} through \tt{Damage} -- take a \tt{Severe Injury}. Record damage die and gain a \tt{Scar}.
+    \item[\textbf{\textdagger}] If a character lost half or more of their remaining \Mi{} -- take a \tt{Lethal Injury}. Gain a \tt{Scar} and blackout.
 \end{itemize}
 
 }
 
 The amount of \tt{Vital} and \tt{Periphery} inventory slots determines number of \tt{Injuries} any character can can sustain: 
-they record the damage die and an \texttt{Affliction} you gain after rolling a \tt{Scar}.
+they record the damage die and an \tt{Affliction} you gain after rolling a \tt{Scar}.
 
 \tt{Lethal Injury} can occupy only \tt{Vital} slot, while \tt{Severe} can occupy any slot, but it is treated as \tt{Lethal} if you fill a \tt{Vital} slot with it.
 
-Injury persists until healed(p.\pageref*{sec:healing}) and \textbf{disables} \tt{Inventory Slot} it occupies \textbf{once the combat the character got it in is over}. Adrenaline is a hell of a drug.
+Injury persists until healed(p.\pageref*{sec:healing}) and \textbf{disables} \tt{Inventory Slot} it occupies \textbf{once the combat or scene the character got it in is over}. Adrenaline is a hell of a drug.
 
-\paragraph*{Scar} is gained by rolling the recorded damage die, adding the number of other \tt{Injuries} the character has, and consulting the Scar table below. That also determines affliction.
+\paragraph*{Scar} is gained by rolling the recorded damage die and consulting the Scar table below. That also determines affliction.
 
-Until affliction is treated, character loses \tt{1} of the corresponding(see Afflictions below) \tt{Virtue} if the injury occupies \tt{Peripheral Slot} and \tt{d4} if it is a \tt{Vital Slot}.
+\
 
-\begin{center}
-  \rowcolors{2}{gray!25}{white}
+\colbox{
+    
+Afflictions for \tt{Severe(Lethal) Injuries} cause virtue loss over time until treated.
+
+\begin{itemize}[nosep, leftmargin=*]
     \label{sec:affliction}
-    \begin{tabular}{|m{1.7cm}|m{6cm}|}
-        \hline
-        \multicolumn{2}{|c|}{\textbf{Afflictions}} \\
-        \hline
-        \texttt{Bleeding} & The cut is deep: lose \texttt{Might} when your turn starts.\\
-        \texttt{Numbness} & Muscles refuse to comply: lose \Fi{} when your turn starts.\\
-        \texttt{Agony} & Pain is unbearable: lose \Cl{} when your turn starts.\\
-        \texttt{Distress} & Grievous wound:  lose \texttt{Will} when your turn starts.\\
-        \hline
-    \end{tabular}
-\end{center}
-
+    \item \textbf{Bleeding:} The cut is deep, lose \tt{1}(\tt{d4}) \Mi{} when your turn starts.
+    \item \textbf{Numbness:} Muscles refuse to comply, lose \tt{1}(\tt{d4}) \Fi{} when your turn starts.
+    \item \textbf{Agony:} Torment is unbearable, lose \tt{1}(\tt{d4}) \Cl{} when your turn starts.
+    \item \textbf{Distress:} Grievous wound, lose \tt{1}(\tt{d4}) \Wi{} when your turn starts.
+\end{itemize}
+}
 
 \newcolumn
 
@@ -51,25 +48,22 @@ Until affliction is treated, character loses \tt{1} of the corresponding(see Aff
   \label{scars}
     \begin{tabular}{|c|p{6.4cm}|}
         \hline
-        \textbf{Roll} & \textbf{Scar} \\
+        \textbf{Roll} & \textbf{Scar \& Affliction} \\
         \hline
-        \texttt{1} & A lucky escape, but you are in \tt{Distress}. \\
-        \texttt{2} & Scarlet flare blossoms. Lose \texttt{d6} \Wi{}. Your are \tt{Bleeding}. \\
-        \texttt{3} & Sudden pain and then nothing, Lose \texttt{d6} \Fi{}. You feel \tt{Numbness} creeping in. \\
-        \texttt{4} & Pain drowns the senses, Lose \texttt{d6} \Cl{}. You are in \tt{Agony}.\\
-        \texttt{5} & Something wrong on the inside. Gain Lose \texttt{2d6} \Fi{}. You are in \tt{Distress}. \\
-        \texttt{6} & Gruesome vision of torn flesh, Lose \texttt{2} \texttt{Focus}. Your are \tt{Bleeding}. \\
-        \texttt{7} & A daze of a heavy blow, Lose \texttt{2d6} \Cl{}. You feel \tt{Numbness} creeping in. \\
-        \texttt{8} & Something taken in violent struggle, Gain \texttt{2} \texttt{Stress}. You are in \tt{Agony}. \\
-        \texttt{9} & With a crack, a torturous break, Lose \texttt{2d6} \Wi{}. You are in \tt{Distress}. \\
-        \texttt{10} & TODO: ?? You feel \tt{Numbness} creeping in.\\
-        \texttt{11} & Death hunts you. Suffer \texttt{Trauma}. You are in \tt{Distress}.\\
-        \texttt{12} & A most dolorous stroke. TODO: ??\\
-        \texttt{13+} & A spiral of violence makes another turn. Gain one \texttt{Severe Injury}. Your are \tt{Bleeding}. \\
+        \tt{1} &   A lucky escape. Restore your \tt{Dodge}. \\
+        \tt{2} &   Sweet burn of a fresh wound. Gain \tt{2} \tt{Focus}. \\
+        \tt{3} &   Scarlet flare blossoms and its pain soothes you. Reduce \tt{Stress} by \tt{1}. \\
+        \tt{4} &   Something wrong on the inside. Lose \tt{1} \tt{Focus}. Your are \tt{Bleeding}. \\
+        \tt{5} &   Stun of the impact, Lose \tt{d6} \Fi{}. You feel \tt{Numbness} creeping in. \\
+        \tt{6} &   Pain drowns the senses, Lose \tt{d6} \Cl{}. You are in \tt{Agony}. \\
+        \tt{7} &   Gruesome vision of torn flesh, Gain Lose \tt{d6} \Wi{}. You are in \tt{Distress}. \\
+        \tt{8} &   Something taken in violent struggle, Lose \tt{2} \tt{Focus}. You are \tt{Bleeding}. \\
+        \tt{9} &   Daze of a heavy blow. Lose \tt{2d6} \Fi{}. \tt{Numbness} creeps in. \\
+        \tt{10} &  With a crack, a torturous break. Lose \tt{2d6} \Cl{}, you are in \tt{Agony}. \\
+        \tt{11} &  Something wrong on the inside. Lose \tt{2d6} \Wi{}, you are in \tt{Distress}.\\
+        \tt{12} &  Death hunts you. Suffer \tt{Trauma}. \\
         \hline
     \end{tabular}
 \end{center}
-
-\paragraph{TODO:} shift scars downwards, fill low values with beneficial effects. Get rid of 13+ result.
 
 \end{multicols*}

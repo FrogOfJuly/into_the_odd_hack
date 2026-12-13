@@ -5,42 +5,40 @@
 
 These special actions known by knights can
 be performed as described below. Using Feats
-risks the knight becoming \texttt{Fatigued}, which
-prevents them from using further \texttt{Feats} until
+risks the knight becoming \tt{Fatigued}, which
+prevents them from using further \tt{Feats} until
 they rest.
 
 \colbox{
 \paragraph{Smite.} \textit{Release your righteous fury}
 \begin{itemize}[nosep, leftmargin=*]
-    \item Use before rolling a melee \texttt{Attack}.
-    \item The \texttt{Attack} gains either \texttt{+1d12} or \texttt{Blast}.
-    \item Pass \Mi{} save or become \texttt{Fatigued}.
+    \item Use before rolling a melee \tt{Attack}.
+    \item The \tt{Attack} gains either \tt{+1d12} or \tt{Blast}.
+    \item Pass \Mi{} save or become \tt{Fatigued}.
 \end{itemize}
 \paragraph{Impale.} \textit{Bypass all defenses}
 \begin{itemize}[nosep, leftmargin=*]
-    \item Use before rolling an \texttt{Attack}.
+    \item Use before rolling an \tt{Attack}.
     \item Instead of rolling your weapon dice, set them to their maximum values
-    \item Pass \Fi{} save or become \texttt{Fatigued}.
+    \item Pass \Fi{} save or become \tt{Fatigued}.
 \end{itemize}
 \paragraph{Exploit.} \textit{Create an opening to act}
 \begin{itemize}[nosep, leftmargin=*]
-    \item Use after rolling an \texttt{Attack}.
+    \item Use after rolling an \tt{Attack}.
     \item Perform a Gambit without using a die.
-    \item Pass \Cl{} save or become \texttt{Fatigued}.
+    \item Pass \Cl{} save or become \tt{Fatigued}.
 \end{itemize}
 
 \paragraph{Deny.} \textit{Rebuff an attack before it lands}
 \begin{itemize}[nosep, leftmargin=*]
-    \item Use after an \texttt{Attack} roll against you or an ally within arm’s reach.
+    \item Use after an \tt{Attack} roll against you or an ally within arm’s reach.
     \item Discard one Attack die from the roll.
-    \item Pass \Wi{} save or become \texttt{Fatigued}.
+    \item Pass \Wi{} save or become \tt{Fatigued}.
 \end{itemize}
 }
 
 \paragraph{Fatigue} prevents Feats, spells and arcana. 
 You can try to clear it in the beginning of your turn by attempting to pass the failed save again.
-
-% TODO: update character sheet for marking virtue save failed. 
 
 \subsection*{Attack properties}
 
@@ -49,9 +47,9 @@ You can try to clear it in the beginning of your turn by attempting to pass the 
 \paragraph{Blast} attack or weapon targets everybody in the affected area,
 adding attackers weapon dice for each target. 
 
-% TODO: clarify about receiving damage for those attacking at range
-
 \paragraph{Ranged} attacks are only possible if you are not engaged in melee combat. 
+
+\fixme{clarify about receiving damage for those attacking at range}{Fighting back and ranged attacks}
 
 \begin{itemize}[nosep, leftmargin=*]
     \item \textbf{Precise aim} allows to target somebody for a lethal wound. Pass a \Cl{} save to treat your weapon dice from a single source(weapon or spell) as if they rolled their maximum. On fail -- you miss. 
@@ -62,27 +60,27 @@ adding attackers weapon dice for each target.
 
 \subsection*{Gambits}
 
-Attackers can discard any number of dice in \texttt{Attack Roll} with value 4 or higher to perform \texttt{Gambits}, each one causing one of the effects below.
+Attackers can discard any number of dice in \tt{Attack Roll} with value 4 or higher to perform \tt{Gambits}, each one causing one of the effects below.
 The affected foe must be in the same brawling group as the attacker.
 
-For gambits other than \texttt{Bolster}, \texttt{Step Back}, \texttt{Move} and \texttt{Makeshift treatment}, the target receives a \texttt{Might Save} to ignore the effect.
+For gambits other than \tt{Bolster}, \tt{Step Back}, \tt{Move} and \tt{Makeshift treatment}, the target receives a \tt{Might Save} to ignore the effect.
 
 \colbox{
 \begin{itemize}[nosep, leftmargin=*]
-    \item \textbf{Bolster} the \texttt{Attack} for \texttt{+1} to any \texttt{Damage} already assigned
-    \item \textbf{Move} after the Attack, pass a Vigor save if you are \texttt{Stopped}
+    \item \textbf{Bolster} the \tt{Attack} for \tt{+1} to any \tt{Damage} already assigned
+    \item \textbf{Move} after the Attack, pass a Vigor save if you are \tt{Stopped}
     \item \textbf{Repel} a foe away from you
     \item \textbf{Stop} a foe from moving next turn
     \item \textbf{Impair} a weapon on their next turn
     \item \textbf{Trap} a shield until your next turn
-    \item \textbf{Dismount} a foe(add \texttt{d6} to damage dice)
-    \item \textbf{Step back} keeping defense up(\texttt{+1} GD)
+    \item \textbf{Dismount} a foe(add \tt{d6} to damage dice)
+    \item \textbf{Step back} keeping defense up(\tt{+1} GD)
     \item \textbf{Change gear} in a split second
     \item \textbf{Makeshift treatment} of your or an ally's injury within arm’s reach.
     \item \textbf{Other effect} of a similar level of impact
 \end{itemize}
 }
-If a die of \texttt{8} or higher is used in melee, then a Strong Gambit is performed, and the attacker chooses one of the following:
+If a die of \tt{8} or higher is used in melee, then a Strong Gambit is performed, and the attacker chooses one of the following:
 
 \begin{itemize}[nosep, leftmargin=*]
     \item \textbf{No Save} is granted to the target
@@ -93,9 +91,9 @@ If a die of \texttt{8} or higher is used in melee, then a Strong Gambit is perfo
 
 \paragraph{Change gear} gambit allows for you or your ally at arms reach to swap two items between your combined \tt{Peripheral} slots or free one \tt{Peripheral} slot and equip it back with an item you have.
 
-\paragraph{Makeshift treatment} \texttt{Gambit} allows treating affliction of somebody or of yourself. If target is blackedout you can choose to wake them up.
+\paragraph{Makeshift treatment} \tt{Gambit} allows treating affliction of somebody or of yourself. If target is blackedout you can choose to wake them up.
 
-Pass a \tt{Combined Virtues Save} of \Fi{} of the one who treats and \Wi{} of the treated to \tt{tend} \tt{injure} and its \texttt{affliction}. 
+Pass a \tt{Combined Virtues Save} of \Fi{} of the one who treats and \Wi{} of the treated to \tt{tend} \tt{injure} and its \tt{affliction}. 
 
 \subsection*{Death}
 
