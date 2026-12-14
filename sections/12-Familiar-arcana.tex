@@ -3,16 +3,15 @@
 \paragraph{Blade Ward.} Pick any number of dice -- they are locked into the spell until discarded.
 
 Each time an attack would hit you for damage that is exactly equal to the value of any picked dice, treat the attack as if it was evaded. 
-Return the matching die to the pool, it is no longer part of the spell. The spell persists until dismissed or all dice are spent.
+Discard the matching die, it is no longer part of the spell. The spell lasts until dismissed or all dice are spent.
 
 \paragraph{Mind Sliver.} Pick any amount of dice, perform a ranged attack as if they are your weapon dice. 
 
 However, the damage from this spell is dealt to \Wi{} or \Cl{} instead of \Mi{}. 
 If half or more \tt{Virtue} is lost as a result of this spell, the target's attacks are \tt{Impaired} until your next turn.
 
-\paragraph{Conjure embodiment of magic.} Pick up to two dice three times; values for each pick determine virtues of the embodiment.
-Then pick an additional die -- this is its dodge.
-Embodiment obeys your commands and vanishes when any of its virtues reach zero.
+\paragraph{Conjure embodiment of magic.} Pick up to two dice four times; values for each pick determine virtues and secondary attributes of the embodiment.
+It obeys your commands and vanishes when any of its virtues reach zero.
 At dawn of each day, you need to maintain it: pick up to two dice; that's the new Vigor of the embodiment.
 
 Otherwise, halve each of its virtues, rounding down. Embodiments are unnatural for this world, so at dawn, reduce its Clarity by 2.
@@ -33,12 +32,12 @@ They are not very strong, so nothing heavier is feasible. You can still benefit 
 They last for a task you summoned them to fulfill or for one combat. Slowly dissipate when idle.
 
 \paragraph{Mage armour.}
-Pick any number of dice that amount to either \tt{4}, \tt{6}, \tt{8}, \tt{10} or \tt{12}. 
-You get a \tt{mage armour die} with corresponding amount of faces. Each time you receive damage you roll that die and subtract the value rolled before applying \tt{Dodge} and \tt{Armour}.
+Pick any number of dice that sum to either \tt{4}, \tt{6}, \tt{8}, \tt{10} or \tt{12}. 
+You get a \tt{mage armour die} with corresponding amount of faces. Each time you receive damage you roll that die and subtract the value rolled before accounting for \tt{Aromour}, but after \tt{Block} or \tt{Dodge}.
 Damage is reduced by that amount. 
 
-If some damage makes it through after reduction -- the armour is breached and you downface the die. 
-Armour persists until you are unconscious, asleep or when it would go below \tt{d1}.
+If some damage still makes it through -- the armour is breached and you \tt{Downface} the die. 
+Armour persists until you are unconscious, asleep or when the die depletes.
 
 You can apply mage armour to a target other than yourself, but the amounts you must pick for corresponding \tt{magic armour dice} are \tt{7}, \tt{9}, \tt{11}, \tt{13} and \tt{15}.
 

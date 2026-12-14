@@ -28,12 +28,12 @@ However, despite all the differences, you feel the same. Maybe a bit duller to t
 At last, you notice that your wounds are not healing.
 
 \begin{itemize}[nosep, leftmargin=*]
-    \item You don't lose Vigor. Since you discover this change in yourself, record \tt{Damage} you receive that would have been subtracted from your \Mi{}.
-    \item For each 3 points of \tt{Damage} accumulated this way treat your maximum \Mi{} as if it is reduced by \tt{1}. When it reaches \tt{0}, your body loses structural integrity and dissolves to dust.
-    \item You accumulate \tt{Injuries} based on \tt{Damage} received and wither away when you are out of \tt{Injury slots}.
-    \item You can kinda feel how your insides should be arranged and don't feel much pain, so you can mend yourself from two \tt{Injuries} during one \tt{Long Rest} without rolls.
+    \item You don't lose \Mi{}. Since you discover this change in yourself, record \tt{Damage} you receive that would have been subtracted from your \Mi{}.
+    \item For each 3 points of \tt{Damage} accumulated, treat your maximum \Mi{} as if it is reduced by \tt{1}. When it reaches \tt{0}, your body loses structural integrity and dissolves to dust.
+    \item You accumulate \tt{Injuries} based on \tt{Damage} received and wither away when you are out of \tt{Inventory slots} for them.
+    \item You can kinda feel how your insides should be arranged and don't feel much pain. You can try to mend yourself from two \tt{Injuries} per day.
 \end{itemize}
-If you find a puppet master that will agree to such an outstanding demand, they could try to patch your body to restore its former shape, reducing the recorded \tt{Damage}.
+If you find a puppet master that will agree to such an outstanding demand, they could try to patch your body to restore its former shape, reducing the accumulated \tt{Damage}.
 
 \subsection*{Bloating Infection}
 
@@ -49,7 +49,7 @@ You move with visible delay, and your reaction is impaired.
 When injured -- you feel neither pain nor distress.
 
 \begin{itemize}[nosep, leftmargin=*]
-    \item Each time you do \tt{Overnight Rest} if your \tt{max GD} is greater than \tt{1} reduce it by \tt{2}.
+    \item After each \tt{Overnight Rest} if your \tt{max} \tt{Dodge} is greater than \tt{1} reduce it by \tt{2}.
     \item For each \tt{2} \tt{Dodge} lost this way increase your maximum \Mi{} by \tt{1}, up to \tt{19}.
     \item You ignore \tt{Afflictions} of \tt{Injuries}.
 \end{itemize}
@@ -66,7 +66,7 @@ You lose \tt{1} \textit{maximum} \Cl{} and now have a \tt{Spellweaving Pool} wit
 \begin{itemize}[nosep, leftmargin=*]
     \item Each morning you must feed the parasite.
     After waking up, roll a die from your \tt{Spellweaving Pool}, lose that much \Cl{}.
-    Restore \tt{1} spent die from the pool.
+    Restore \tt{2} spent die from the pool.
     \item Record total amount of \Cl{} lost this way.
     For each \tt{5} \Cl{} lost -- lose \tt{1} \textit{maximum} \Cl{}, increase pool size by \tt{1} and add an additional \tt{d4} to the pool.
     Permanently \tt{Upface} it once for each other die in the pool.
