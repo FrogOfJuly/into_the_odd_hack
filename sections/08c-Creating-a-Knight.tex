@@ -1,35 +1,72 @@
 \pagetopsection{Creating a Knight}
 
+\label{sec:knight}
+
 % \tikz[remember picture,overlay] \node[opacity=1,inner sep=0pt] at (page cs:-0.5,-0.45){\includegraphics[width=0.5\paperwidth]{media/witch_cropped-1.png}};
 
 \begin{multicols*}{2}
 
-\paragraph{Feats. } Knight knows all three Feats.
+Create a character as specified on page \pageref*{sec:character_cration}. Knighthood implies access to education and level of artisanship which is unavailable to common folks. 
 
-\subsection*{Weapons \& Gear}
+Knights are nobility and care great deal about their ancestors, and even if wealth is lost and they are utterly insignificant in matters of power they are loyal to, it is source of knight's pride and self-worth. 
 
-Write how to choose it.
+\paragraph*{Lineage} determines gear, weapons and the gift of the accolade. Roll a \d{6} to determine one for your character.
+
+\paragraph{Feats} represent martial training during squireship. Knight knows all four Feats.
+
+\paragraph*{Knight's steed} is an ever-present companion of any knight. Roll \d{4} to determine which one is yours.
+
+\paragraph*{Command over death} comes to a knight after toll of the killing settles inside of them. Distribute \tt{3} \emph{levels of weapon mastery} between weapons you own.
+
+\begin{center}
+  \rowcolors{2}{gray!25}{white}
+  \label{sec:steed}
+    \begin{tabular}{|c|p{6.8cm}|p{3cm}|}
+        \hline
+        \multicolumn{3}{|c|}{Knight's steed} \\
+        \hline
+        \textbf{Roll} & \textbf{Nature \& Stats} & \textbf{Special} \\
+        \hline
+        \tt{1} & Warhorse raised for battle\newline
+                 \tt{Mi}: \tt{14}, \tt{Fi}: \tt{12}, \tt{Cl}: \tt{8}, \tt{Wi}: \tt{12}, \tt{Dodge}: \tt{3}\newline 
+                 Two \tt{Vital slots}
+               & Trample: +\d{8}\newline can carry plates \\
+        \tt{2} & Horned stallion from faraway lands\newline
+                 \tt{Mi}: \tt{12}, \tt{Fi}: \tt{10}, \tt{Cl}: \tt{8}, \tt{Wi}: \tt{10}, \tt{Dodge}: \tt{2}\newline
+                 One \tt{Vital slot}
+               & Trample: \tt{+2\d{8}}\newline can carry plates \\
+        \tt{3} & Beloved friend and trustworthy ally \newline
+                 \tt{Mi}: \tt{11}, \tt{Fi}: \tt{14}, \tt{Cl}: \tt{12}, \tt{Wi}: \tt{11}, \tt{Dodge}: \tt{4}\newline
+                 Two \tt{Periphery slots}
+               & Trained, fearless, will carry the owner to safety \\
+        \tt{4} & Wild horse, barely tamed, but loyal to you\newline
+                 \tt{Mi}: \tt{10}, \tt{Fi}: \tt{12}, \tt{Cl}: \tt{10}, \tt{Wi}: \tt{12}, \tt{Dodge}: \tt{5}\newline
+                 One \tt{Vital} slot and one \tt{Periphery} slot
+               & Trample: +\d{6}\newline Can always walk back to humans \\
+        \hline
+    \end{tabular}
+\end{center}
+
+
+\
 
 \newcolumn
 
-\subsection*{Weapon mastery}
+\subsection*{Weapon mastery} 
 
-\fixme{Probably should go into knight's identity instead of just being a trait. 
-A knight should probably already have a weapon of their choice with mastery attached.}
-{Move weapon mastery to knight creation}
-
-manifests when a knight develops an uncanny fascination with their weapons. 
+A knight develops an uncanny connection with their weapons. 
 They treat them not as mere tools of the craft, but as partners or trustworthy friends.
 
 That allows them to see beyond the material, beyond the function, but towards possibilities.
 
-Each time you roll a maximum value on a weapon die, put a mark on the weapon it belongs to. 
-When amount of marks matches its largest weapon die -- you obtain a level of mastery with this weapon. 
+Each time you roll a maximum value on a weapon die, put a mark on the weapon or shield it belongs to. 
+When amount of marks matches its largest weapon die -- you obtain a \emph{level of mastery} with this weapon. 
 
-When you use \tt{Focus} or \tt{Stress} and choose to duplicate the dice that belong to your weapon -- for each mastery level
-you can keep the dice that otherwise would be discarded due to accumulated \tt{Advantages}.
+When you use \tt{Focus} or \tt{Stress} and choose to duplicate a die that belong to a mastered weapon -- for each mastery level
+you can keep a die that otherwise would be discarded due to accumulated \tt{Advantages}.
 
 Weapon mastery levels do not transfer between any weapons even if they are of the same type, e.g. replacing one shortsword with another does not allow to keep the mastery level.
+
 
 
 \end{multicols*}
