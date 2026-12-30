@@ -16,6 +16,10 @@
 % putting table at the page bottom
 \usepackage{stfloats}
 
+% table of content inerline interval
+\usepackage{tocloft}
+\setlength\cftparskip{-4pt}
+
 % footnotes
 \usepackage[perpage]{footmisc}
 \newcommand\blfootnote[1]{%
@@ -162,56 +166,32 @@ contents={%
 % Witchcraft
 \newpage \input{sections/13-Witchcraft.tex}
 \newpage \input{sections/14-Creating-a-Witch.tex}
+
 \newpage \input{sections/15-Thaliat.tex}
 \newpage \input{sections/16-Vesna.tex}
 \newpage \input{sections/17-Aestur.tex}
 \newpage \input{sections/18-Corrust.tex}
-% \newpage \input{sections/19-Quirks.tex}
 
+% Apothecary
+\newpage \input{sections/19-Alchemy.tex}
+\newpage \input{sections/19a-Apothecary.tex}
+
+% Construct
+\newpage \input{sections/19b-Roaming-illness.tex}
+\newpage \input{sections/19c-Construct.tex}
+
+% Traits 
 \newpage \input{sections/20-Traits.tex}
 \newpage \input{sections/20a-Traits.tex}
 \newpage \input{sections/20b-Traits.tex}
 \newpage \input{sections/20c-Traits.tex}
 
-% \newgeometry{
-%     bindingoffset=0cm,
-%     inner=0cm, % Inner margin
-%     outer=-0.71cm, % Outer margin
-%     top=0cm, % Top margin
-%     bottom=0.0cm, % Bottom margin
-%     footskip=0cm, % Space for the page number
-%     headheight=12pt
-% }
-
-% \savegeometry{odd_revelation}
-% \restoregeometry
-
-% \newgeometry{
-%     bindingoffset=0cm,
-%     inner=-0.7cm, % Inner margin
-%     outer=0cm, % Outer margin
-%     top=0cm, % Top margin
-%     bottom=0cm, % Bottom margin
-%     footskip=0cm, % Space for the page number
-%     headheight=12pt
-% }
-
-% \savegeometry{even_revelation}
-% \restoregeometry
-
-% \newpage \input{sections/20f-Revelations.tex}
-% \newpage \input{sections/20g-Revelations.tex}
-% \newpage \input{sections/20h-Revelations.tex}
-% \newpage \input{sections/20i-Revelations.tex}
-
 \loadgeometry{default}
 
+% Extra
 \newpage \input{sections/21-Sickness-n-Malady.tex}
 \newpage \input{sections/22-Sickness-n-Malady.tex}
 \newpage \input{sections/23-Forgotten-arcana.tex}
 \newpage \input{sections/24-Forgotten-arcana.tex}
-
-% \newpage \input{sections/25-Reference.tex}
-% \newpage \input{sections/25a-Reference.tex}
 
 \end{document}

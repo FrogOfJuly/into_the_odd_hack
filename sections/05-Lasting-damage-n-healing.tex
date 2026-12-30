@@ -11,8 +11,8 @@ When a character suffers \tt{Damage} in combat that reduces \Mi{} they might sus
 
 \colbox{
 \begin{itemize}[nosep, leftmargin=*]
-    \item[\ding{170}] If a character lost from \tt{4} to half of their remaining \Mi{} through \tt{Damage} -- take a \tt{Severe Injury}. Record damage die and gain a \tt{Scar}.
-    \item[\textbf{\textdagger}] If a character lost half or more of their remaining \Mi{} -- take a \tt{Lethal Injury}. Gain a \tt{Scar} and blackout.
+    \item[\ding{170}] If a character lost from \tt{4} to half of their remaining \Mi{} through \tt{Damage} -- take a \tt{Severe Injury}. Record damage die and gain a \tt{Scar} and \tt{affliction}.
+    \item[\textbf{\textdagger}] If a character lost half or more of their remaining \Mi{} -- take a \tt{Lethal Injury}. They gain a \tt{Scar}, an \tt{affliction} and blackout.
 \end{itemize}
 
 }
@@ -51,18 +51,18 @@ Afflictions for \tt{Severe(Lethal) Injuries} cause virtue loss over time until t
         \textbf{Roll} & \textbf{Scar \& Affliction} \\
         \hline
         \rowcolor{gray!25}
-        \tt{1} &   A lucky escape. Restore your \tt{Dodge}. \\
-        \rowcolor{gray!12}
+        \tt{1} &   A lucky escape. Restore \tt{Dodge}. \\
+        % \rowcolor{gray!12}
         \tt{2} &   Something wrong on the inside. Lose \tt{1} \tt{Focus}. Your are \tt{Bleeding}. \\
         \tt{3} &   Stun of the impact, Lose \tt{d6} \Fi{}. You feel \tt{Numbness} creeping in. \\
         \tt{4} &   Pain drowns the senses, Lose \tt{d6} \Cl{}. You are in \tt{Agony}. \\
         \tt{5} &   Gruesome vision of torn flesh, Gain Lose \tt{d6} \Wi{}. You are in \tt{Distress}. \\
         \rowcolor{gray!25}
-        \tt{6} &   Sweet burn of a fresh wound. Gain \tt{2} \tt{Focus}. \\ 
-        \rowcolor{gray!12}
+        \tt{6} &   Sweet burn of a fresh wound. Restore \tt{Focus}. \\ 
+        % \rowcolor{gray!12}
         \tt{7} &   Something taken in violent struggle, Lose \tt{2} \tt{Focus}. You are \tt{Bleeding}. \\
         \rowcolor{gray!25}
-        \tt{8} &   Scarlet flare blossoms and its pain soothes you. Reduce \tt{Stress} by \tt{1}. \\
+        \tt{8} &   Scarlet flare blossoms and its pain soothes you. Reduce \tt{Stress} by \tt{2}. \\
         \tt{9} &   Daze of a heavy blow. Lose \tt{2d6} \Fi{}. \tt{Numbness} creeps in. \\
         \tt{10} &  With a crack, a torturous break. Lose \tt{2d6} \Cl{}, you are in \tt{Agony}. \\
         \tt{11} &  Something wrong on the inside. Lose \tt{2d6} \Wi{}, you are in \tt{Distress}.\\
